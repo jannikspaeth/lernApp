@@ -11902,5 +11902,293 @@
   "i": "Es gehört zu einer Reihe australischer Cyberangriffe 2026.",
   "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11",
   "p": 1
+ },
+ {
+  "id": "2026-12-12.de.1",
+  "d": "2026-12-12",
+  "r": "de",
+  "k": "Recht",
+  "q": "Welche Partei soll laut tagesschau-Bericht vom 12. Dezember 2026 künftig das Justizministerium Sachsen-Anhalts führen?",
+  "a": "AfD",
+  "w": [
+   "CDU",
+   "SPD",
+   "FDP"
+  ],
+  "i": "Der Bericht fragt, was das für die Unabhängigkeit von Justiz und Staatsanwaltschaft bedeutet.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-12.de.2",
+  "d": "2026-12-12",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "In wie vielen Städten demonstrierten am 12. Dezember 2026 Zehntausende Menschen gegen die AfD?",
+  "a": "40",
+  "w": [
+   "10",
+   "15",
+   "100"
+  ],
+  "i": "In vielen Städten kamen deutlich mehr Menschen als erwartet.",
+  "src": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-12.de.3",
+  "d": "2026-12-12",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Welche Fluggesellschaft gehörte laut tagesschau-Bericht vom 12. Dezember 2026 zu den Zielen eines Cyberangriffs auf mehrere Airlines?",
+  "a": "Ryanair",
+  "w": [
+   "Lufthansa",
+   "Air France",
+   "Iberia"
+  ],
+  "i": "Betroffen waren auch Wizz Air und Jet2; Hunderttausende Kunden sollen betroffen sein.",
+  "src": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-12.de.4",
+  "d": "2026-12-12",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Was hat die EU laut tagesschau-Bericht vom 12. Dezember 2026 beschlossen einzuführen?",
+  "a": "Den digitalen Euro",
+  "w": [
+   "Eine gemeinsame Einlagensicherung",
+   "Eurobonds",
+   "Eine Bargeldobergrenze von 1.000 Euro"
+  ],
+  "i": "Am Erfolg des Projekts gibt es laut Bericht auch Zweifel.",
+  "src": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-12.de.5",
+  "d": "2026-12-12",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welchen Gegner schlug Borussia Dortmund am 12. Dezember 2026 in der Fußball-Bundesliga auf dem Weg zur Weihnachtsmeisterschaft?",
+  "a": "FC Augsburg",
+  "w": [
+   "Werder Bremen",
+   "SC Freiburg",
+   "FSV Mainz 05"
+  ],
+  "i": "Der Sportschau-Bericht hebt Veermans Flanke hervor.",
+  "src": "https://www.sportschau.de/fussball/bundesliga/veerman-flankt-bvb-richtung-wintermeisterschaft,spielbericht-borussia-dortmund-augsburg-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-12.de.6",
+  "d": "2026-12-12",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welchen Bundesligisten besiegte der 1. FC Köln am 12. Dezember 2026 mit Konterfußball?",
+  "a": "RB Leipzig",
+  "w": [
+   "Union Berlin",
+   "TSG Hoffenheim",
+   "VfL Wolfsburg"
+  ],
+  "i": "Laut Sportschau war Köln zu schnell für Leipzig.",
+  "src": "https://www.sportschau.de/fussball/bundesliga/koeln-kontert-leipzig-eiskalt-aus,spielbericht-koeln-rbl-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-12.de.7",
+  "d": "2026-12-12",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welcher Streamingdienst kaufte laut Sportschau-Meldung vom 12. Dezember 2026 TV-Rechte für die Männer-Fußball-WM?",
+  "a": "Netflix",
+  "w": [
+   "Amazon Prime Video",
+   "Disney+",
+   "Apple TV+"
+  ],
+  "i": "Die Meldung erschien am 12. Dezember 2026 auf sportschau.de.",
+  "src": "https://www.sportschau.de/fussball/netflix-kauft-tv-rechte-fuer-maenner-wm,netflix-tv-rechte-wm-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-12.de.8",
+  "d": "2026-12-12",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welches Land ist laut Auslosung vom 12. Dezember 2026 Gruppengegner der DFB-Frauen bei der Frauen-WM 2027?",
+  "a": "Norwegen",
+  "w": [
+   "Schweden",
+   "Spanien",
+   "Frankreich"
+  ],
+  "i": "Weitere Gegner sind Südkorea sowie Haiti oder Ghana.",
+  "src": "https://www.sportschau.de/fussball/fifa-frauen-wm/auslosung-fifa-frauen-weltmeisterschaft-brasilien-dfb-frauen-gruppe,auslosung-fifa-frauen-wm-2027-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-12.de.9",
+  "d": "2026-12-12",
+  "r": "de",
+  "k": "Sport",
+  "q": "Auf welche Nationalmannschaft treffen die DHB-Frauen laut Sportschau-Vorbericht vom 12. Dezember 2026 bei der Handball-EM?",
+  "a": "Frankreich",
+  "w": [
+   "Dänemark",
+   "Norwegen",
+   "Ungarn"
+  ],
+  "i": "Der Vorbericht nennt den Gegner „Weltklasse im Quadrat“.",
+  "src": "https://www.sportschau.de/handball/frauen-em/gegen-weltklasse-im-quadrat-dhb-frauen-treffen-auf-frankreich,vorbericht-fra-ger-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-12.welt.1",
+  "d": "2026-12-12",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wer trat nach dem Scheitern der Haushaltsverhandlungen am 12. Dezember 2026 als belgischer Premierminister zurück?",
+  "a": "Bart De Wever",
+  "w": [
+   "Alexander De Croo",
+   "Charles Michel",
+   "Elio Di Rupo"
+  ],
+  "i": "König Philippe nahm den Rücktritt an; De Wever führt die Regierung kommissarisch weiter.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12",
+  "p": 3
+ },
+ {
+  "id": "2026-12-12.welt.2",
+  "d": "2026-12-12",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Welcher katalanische Separatistenführer, der 2017 die Unabhängigkeit Kataloniens ausrief, kehrte am 12. Dezember 2026 nach Spanien zurück?",
+  "a": "Carles Puigdemont",
+  "w": [
+   "Artur Mas",
+   "Pedro Sánchez",
+   "Alberto Núñez Feijóo"
+  ],
+  "i": "Er war nach seiner Amtsenthebung nach Belgien geflohen.",
+  "src": "https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-12.welt.3",
+  "d": "2026-12-12",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "In welchem Land kam es am 12. Dezember 2026 zu schweren Explosionen in einer Munitionsfabrik nahe Belgrad?",
+  "a": "Serbien",
+  "w": [
+   "Kroatien",
+   "Bosnien und Herzegowina",
+   "Bulgarien"
+  ],
+  "i": "Laut Meldungen wurden mehr als 1.600 Menschen verletzt, mindestens 11 starben.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12",
+  "p": 3
+ },
+ {
+  "id": "2026-12-12.welt.4",
+  "d": "2026-12-12",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Wie viele Fahrzeuge waren am 12. Dezember 2026 an einer Kollision mit Feuer im Carlin-Tunnel in Nevada beteiligt?",
+  "a": "14",
+  "w": [
+   "4",
+   "40",
+   "140"
+  ],
+  "i": "Gouverneur Joe Lombardo rief den Notstand aus, weil die Highways I-80 und US 93 blockiert waren.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12",
+  "p": 1
+ },
+ {
+  "id": "2026-12-12.welt.5",
+  "d": "2026-12-12",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "In welcher Meerenge lief am 12. Dezember 2026 laut iranischem Militär ein Supertanker auf eine Seemine?",
+  "a": "Straße von Hormus",
+  "w": [
+   "Bab al-Mandab",
+   "Straße von Malakka",
+   "Bosporus"
+  ],
+  "i": "Das Schiff wurde mit schwerem Maschinenraumschaden aufgegeben.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12",
+  "p": 2
+ },
+ {
+  "id": "2026-12-12.welt.6",
+  "d": "2026-12-12",
+  "r": "welt",
+  "k": "Gesellschaft",
+  "q": "Wie alt wurde die Britin Ethel Caterham, die als ältester Mensch der Welt galt und am 12. Dezember 2026 gemeldet starb?",
+  "a": "117 Jahre",
+  "w": [
+   "109 Jahre",
+   "112 Jahre",
+   "121 Jahre"
+  ],
+  "i": "Sie war zuletzt der älteste lebende Mensch der Welt.",
+  "src": "https://www.tagesschau.de/ausland/europa/aeltester-mensch-tot-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-12.welt.7",
+  "d": "2026-12-12",
+  "r": "welt",
+  "k": "Gesellschaft",
+  "q": "In welcher US-Stadt tötete am 12. Dezember 2026 ein Bewaffneter mit Hakenkreuzweste einen Menschen vor einer Moschee?",
+  "a": "Milwaukee",
+  "w": [
+   "Detroit",
+   "Chicago",
+   "Minneapolis"
+  ],
+  "i": "Der Anschlag galt einem islamischen Zentrum.",
+  "src": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-12.welt.8",
+  "d": "2026-12-12",
+  "r": "welt",
+  "k": "Sport",
+  "q": "Wer gewann am 12. Dezember 2026 das Damen-Einzel beim Eiskunstlauf-Grand-Prix-Finale in Chongqing?",
+  "a": "Mao Shimada",
+  "w": [
+   "Kaori Sakamoto",
+   "Alysa Liu",
+   "Loena Hendrickx"
+  ],
+  "i": "Sie siegte mit persönlicher Bestleistung von 247,42 Punkten vor Ami Nakai und Mone Chiba.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12",
+  "p": 2
+ },
+ {
+  "id": "2026-12-12.welt.9",
+  "d": "2026-12-12",
+  "r": "welt",
+  "k": "Sport",
+  "q": "Welcher Biathlet jubelte am 12. Dezember 2026 laut Sportschau nach einem perfekten Verfolgungsrennen der Männer?",
+  "a": "Sturla Holm Lægreid",
+  "w": [
+   "Quentin Fillon Maillet",
+   "Johannes Thingnes Bø",
+   "Martin Ponsiluoma"
+  ],
+  "i": "Die Sportschau titelte „Laegreid jubelt nach perfektem Verfolgungsrennen“.",
+  "src": "https://www.sportschau.de/wintersport/biathlon/laegreid-jubelt-nach-perfektem-verfolgungsrennen,biathlon-verfolgung-maenner-128.html",
+  "p": 1
  }
 ]
