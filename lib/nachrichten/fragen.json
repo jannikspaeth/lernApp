@@ -1,21 +1,5 @@
 [
  {
-  "id": "2026-05-27.de.1",
-  "d": "2026-05-27",
-  "r": "de",
-  "k": "Sport",
-  "q": "In welcher deutschen Stadt fand am 27. Mai 2026 das Finale der UEFA Conference League statt?",
-  "a": "Leipzig",
-  "w": [
-   "Dortmund",
-   "Stuttgart",
-   "Frankfurt am Main"
-  ],
-  "i": "Das Spiel fand in der Arena in Leipzig statt, die auch bei der EM 2024 Spielort war.",
-  "src": "https://en.wikipedia.org/wiki/2026_in_Germany",
-  "p": 1
- },
- {
   "id": "2026-05-30.welt.1",
   "d": "2026-05-30",
   "r": "welt",
@@ -12190,5 +12174,277 @@
   "i": "Die Sportschau titelte „Laegreid jubelt nach perfektem Verfolgungsrennen“.",
   "src": "https://www.sportschau.de/wintersport/biathlon/laegreid-jubelt-nach-perfektem-verfolgungsrennen,biathlon-verfolgung-maenner-128.html",
   "p": 1
+ },
+ {
+  "id": "2026-12-13.de.1",
+  "d": "2026-12-13",
+  "r": "de",
+  "k": "Politik",
+  "q": "Welcher Partei gehört Sachsen-Anhalts Ministerpräsident Siegmund an, dessen Regierung laut tagesschau am 13. Dezember 2026 eine „migrationspolitische Kehrtwende“ ankündigte?",
+  "a": "AfD",
+  "w": [
+   "CDU",
+   "SPD",
+   "BSW"
+  ],
+  "i": "Die AfD in Sachsen-Anhalt kündigte eine Vielzahl von Einzelmaßnahmen an; die tagesschau fragte, ob die Pläne rechtlich zulässig sind.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-13.de.2",
+  "d": "2026-12-13",
+  "r": "de",
+  "k": "Politik",
+  "q": "Welche Partei beschloss am 13. Dezember 2026 einen Plan gegen die wachsende Macht der AfD?",
+  "a": "Die Linke",
+  "w": [
+   "Die Grünen",
+   "Die FDP",
+   "Das BSW"
+  ],
+  "i": "Die AfD gewinnt an Einfluss, die Linke suchte laut tagesschau nach einer Antwort darauf.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/linke-schwerdtner-pantisano-afd-siegmund-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-13.de.3",
+  "d": "2026-12-13",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Welche Haushalte müssen laut tagesschau im Herbst 2026 beim Heizen besonders deutlich mehr bezahlen als 2025?",
+  "a": "Haushalte mit Ölheizung",
+  "w": [
+   "Haushalte mit Wärmepumpe",
+   "Haushalte mit Pelletheizung",
+   "Haushalte mit Nachtspeicherheizung"
+  ],
+  "i": "Heizen ist im Herbst 2026 deutlich teurer als im Vorjahr, besonders bei Ölheizungen.",
+  "src": "https://www.tagesschau.de/wirtschaft/verbraucher/heizen-haushalte-teurer-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-13.de.4",
+  "d": "2026-12-13",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welche Mannschaft rang die deutsche Handball-Nationalmannschaft der Frauen am 13. Dezember 2026 bei der EM in einem Krimi nieder?",
+  "a": "Frankreich",
+  "w": [
+   "Dänemark",
+   "Norwegen",
+   "Ungarn"
+  ],
+  "i": "Die Sportschau berichtete von einem „EM-Krimi“ gegen Frankreich.",
+  "src": "https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-13.de.5",
+  "d": "2026-12-13",
+  "r": "de",
+  "k": "Sport",
+  "q": "Wer krönte am 13. Dezember 2026 in Davos ihr Langlauf-Comeback, woraufhin laut Sportschau Tränen flossen?",
+  "a": "Victoria Carl",
+  "w": [
+   "Katharina Hennig",
+   "Laura Gimmler",
+   "Pia Fink"
+  ],
+  "i": "Die Sportschau titelte „Carl krönt Langlauf-Comeback in Davos – dann fließen die Tränen“.",
+  "src": "https://www.sportschau.de/wintersport/langlauf/carl-kroent-langlauf-comeback-in-davos-dann-fliessen-die-traenen,langlauf-carl-112.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-13.de.6",
+  "d": "2026-12-13",
+  "r": "de",
+  "k": "Sport",
+  "q": "Auf welchen deutschen Darts-Profi trifft Beau Greaves bei der WM im Dezember 2026, nachdem sie als zweite Frau ein WM-Spiel gewann?",
+  "a": "Gabriel Clemens",
+  "w": [
+   "Martin Schindler",
+   "Ricardo Pietreczko",
+   "Max Hopp"
+  ],
+  "i": "Greaves schrieb laut Sportschau WM-Geschichte und trifft in der nächsten Runde auf Clemens.",
+  "src": "https://www.sportschau.de/darts/greaves-gewinnt-als-zweite-frau-ein-wm-spiel-und-trifft-jetzt-auf-clemens,greaves-wade-darts-wm-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-13.de.7",
+  "d": "2026-12-13",
+  "r": "de",
+  "k": "Wissenschaft",
+  "q": "Welcher Sternschnuppenstrom erreichte Mitte Dezember 2026 laut tagesschau seinen Höhepunkt?",
+  "a": "Geminiden",
+  "w": [
+   "Perseiden",
+   "Leoniden",
+   "Lyriden"
+  ],
+  "i": "Die Entstehung der Geminiden war lange ein Rätsel.",
+  "src": "https://www.tagesschau.de/wissen/weltraum/sternschnuppen-geminiden-norddeutschland-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-13.de.8",
+  "d": "2026-12-13",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Auf welcher Autobahn starben am 13. Dezember 2026 bei einem Busunfall zwei Menschen?",
+  "a": "A24",
+  "w": [
+   "A7",
+   "A1",
+   "A9"
+  ],
+  "i": "Bei dem Unfall wurden außerdem mehrere Menschen verletzt.",
+  "src": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-13.welt.1",
+  "d": "2026-12-13",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "In welcher chinesischen Region erschütterte am 13. Dezember 2026 ein Erdbeben den Landkreis Xiji und forderte mindestens 61 Tote?",
+  "a": "Ningxia",
+  "w": [
+   "Sichuan",
+   "Yunnan",
+   "Xinjiang"
+  ],
+  "i": "Nach Angaben von Xinhua wurden zudem 121 Menschen verletzt, 44 galten als verschüttet.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
+  "p": 3
+ },
+ {
+  "id": "2026-12-13.welt.2",
+  "d": "2026-12-13",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Wie viele Tage Staatstrauer ordnete Serbien am 13. Dezember 2026 nach den Explosionen in der Munitionsfabrik Prva Iskra an?",
+  "a": "Drei Tage",
+  "w": [
+   "Einen Tag",
+   "Sieben Tage",
+   "Zehn Tage"
+  ],
+  "i": "Die Explosionen nahe Belgrad forderten mindestens 13 Tote und fast 1.800 Verletzte.",
+  "src": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-13.welt.3",
+  "d": "2026-12-13",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Welche von Moldau abtrünnige Region wählte am 13. Dezember 2026 einen Präsidenten, wobei nur zwei zugelassene Kandidaten antraten?",
+  "a": "Transnistrien",
+  "w": [
+   "Gagausien",
+   "Abchasien",
+   "Südossetien"
+  ],
+  "i": "Zur Wahl standen Vizepremier Vitali Neagu und der Abgeordnete Vadim Kravchuk.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
+  "p": 2
+ },
+ {
+  "id": "2026-12-13.welt.4",
+  "d": "2026-12-13",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Welches Ereignis will Israels neue Regierung laut tagesschau im Dezember 2026 von einer Kommission untersuchen lassen?",
+  "a": "Den Hamas-Überfall vom 7. Oktober 2023",
+  "w": [
+   "Den Jom-Kippur-Krieg von 1973",
+   "Den Libanonkrieg von 2006",
+   "Den Gaza-Krieg von 2014"
+  ],
+  "i": "Die Kommission soll die Hintergründe des Überfalls aufarbeiten.",
+  "src": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-13.welt.5",
+  "d": "2026-12-13",
+  "r": "welt",
+  "k": "Politik",
+  "q": "In welche US-Stadt reiste Bundeskanzler Merz am 13. Dezember 2026 zum G20-Gipfel?",
+  "a": "Miami",
+  "w": [
+   "Washington",
+   "New York",
+   "Los Angeles"
+  ],
+  "i": "Aus deutscher Sicht fehlten laut tagesschau einige Themen auf der Agenda.",
+  "src": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-13.welt.6",
+  "d": "2026-12-13",
+  "r": "welt",
+  "k": "Sport",
+  "q": "Wer gewann am 13. Dezember 2026 in Hangzhou das Herren-Einzel der BWF World Tour Finals im Badminton?",
+  "a": "Anders Antonsen",
+  "w": [
+   "Viktor Axelsen",
+   "Kunlavut Vitidsarn",
+   "Shi Yuqi"
+  ],
+  "i": "Der Däne besiegte im Finale den Indonesier Alwi Farhan und holte seinen zweiten Titel bei den World Tour Finals.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
+  "p": 2
+ },
+ {
+  "id": "2026-12-13.welt.7",
+  "d": "2026-12-13",
+  "r": "welt",
+  "k": "Sport",
+  "q": "Bei welchem Premier-League-Schlusslicht verlor Manchester United am 13. Dezember 2026?",
+  "a": "Crystal Palace",
+  "w": [
+   "FC Burnley",
+   "FC Sunderland",
+   "Wolverhampton Wanderers"
+  ],
+  "i": "Laut Sportschau verlor United damit auch bei der Tabellenletzten.",
+  "src": "https://www.sportschau.de/fussball/premier-league/manchester-united-verliert-auch-beim-schlusslicht,spielbericht-crystal-palace-manchester-united-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-13.welt.8",
+  "d": "2026-12-13",
+  "r": "welt",
+  "k": "Umwelt",
+  "q": "Welches Klimaphänomen schafft laut tagesschau im Dezember 2026 ideale Bedingungen für Dengue-Mücken in Peru?",
+  "a": "El Niño",
+  "w": [
+   "La Niña",
+   "Der Monsun",
+   "Die Nordatlantische Oszillation"
+  ],
+  "i": "Die Zahl der Dengue-Toten in Peru hat sich mehr als verdreifacht.",
+  "src": "https://www.tagesschau.de/ausland/amerika/dengue-fieber-todesopfer-peru-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-13.welt.9",
+  "d": "2026-12-13",
+  "r": "welt",
+  "k": "Gesellschaft",
+  "q": "Wie viele neue Kardinäle will der Papst laut tagesschau im Dezember 2026 ernennen?",
+  "a": "Sieben",
+  "w": [
+   "Drei",
+   "Zwölf",
+   "Zwanzig"
+  ],
+  "i": "Kardinäle wählen einen möglichen Nachfolger des Papstes.",
+  "src": "https://www.tagesschau.de/ausland/europa/papst-kardinaele-100.html",
+  "p": 2
  }
 ]
