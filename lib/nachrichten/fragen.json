@@ -12446,5 +12446,277 @@
   "i": "Kardinäle wählen einen möglichen Nachfolger des Papstes.",
   "src": "https://www.tagesschau.de/ausland/europa/papst-kardinaele-100.html",
   "p": 2
+ },
+ {
+  "id": "2026-12-14.de.1",
+  "d": "2026-12-14",
+  "r": "de",
+  "k": "Recht",
+  "q": "Welche Expertengruppe legte am 14. Dezember 2026 rund 30 Vorschläge für neue Regeln im Mietrecht vor, etwa gegen Mietwucher?",
+  "a": "Die Mietrechtskommission",
+  "w": [
+   "Der Sachverständigenrat",
+   "Die Monopolkommission",
+   "Der Normenkontrollrat"
+  ],
+  "i": "Die Kommission befasste sich auch mit der Mietpreisbremse.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/mietrecht-experten-kommission-vorschlaege-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-14.de.2",
+  "d": "2026-12-14",
+  "r": "de",
+  "k": "Politik",
+  "q": "Wer hat im Dezember 2026 seine Kandidatur für den SPD-Vorsitz erklärt und bekommt dafür Unterstützung vom Arbeitnehmerflügel der Partei?",
+  "a": "Hubertus Heil",
+  "w": [
+   "Lars Klingbeil",
+   "Boris Pistorius",
+   "Kevin Kühnert"
+  ],
+  "i": "Heil ist ehemaliger Bundesarbeitsminister.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-14.de.3",
+  "d": "2026-12-14",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Welche Motive sollen laut der am 14. Dezember 2026 vorgestellten Serie der Europäischen Zentralbank künftig die Euro-Banknoten zieren?",
+  "a": "Vögel",
+  "w": [
+   "Brücken",
+   "Flüsse und Seen",
+   "Berühmte Europäer"
+  ],
+  "i": "Die EZB gab die Motivserie für die künftigen Euro-Scheine bekannt.",
+  "src": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-14.de.4",
+  "d": "2026-12-14",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Von welchen Störungen waren Nutzer am 14. Dezember 2026 weltweit betroffen?",
+  "a": "Von Störungen bei Meta-Diensten wie WhatsApp und Facebook",
+  "w": [
+   "Von einem Ausfall des GPS-Systems",
+   "Von einem Ausfall des Online-Bezahldienstes PayPal",
+   "Von einem Stromausfall in Rechenzentren in Frankfurt"
+  ],
+  "i": "Laut tagesschau waren die Störungen später offenbar behoben.",
+  "src": "https://www.tagesschau.de/wirtschaft/unternehmen/meta-stoerungen-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-14.de.5",
+  "d": "2026-12-14",
+  "r": "de",
+  "k": "Sport",
+  "q": "Wie viele Spieler hat Bundestrainer Alfred Gislason im Dezember 2026 für die Handball-Heim-WM 2027 nominiert?",
+  "a": "17",
+  "w": [
+   "12",
+   "21",
+   "25"
+  ],
+  "i": "Die Spieler gelten als „Silber-Helden“ – gemeint ist die Silbermedaille bei der vorigen Weltmeisterschaft.",
+  "src": "https://www.sportschau.de/handball/wm/gislason-setzt-auf-17-silber-helden-fuer-die-heim-wm,handball-wm-2027-dhb-kadernominierung-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-14.de.6",
+  "d": "2026-12-14",
+  "r": "de",
+  "k": "Sport",
+  "q": "Gegen welche Mannschaft spielten die deutschen Handballerinnen bei der Frauen-EM im Dezember 2026 laut Vorbericht vom 14. Dezember?",
+  "a": "Kroatien",
+  "w": [
+   "Dänemark",
+   "Norwegen",
+   "Schweden"
+  ],
+  "i": "Die DHB-Frauen kritisierten außerdem den EM-Spielplan scharf.",
+  "src": "https://www.sportschau.de/handball/frauen-em/dhb-frauen-mit-voller-kraft-gegen-kroatien,vorbericht-ger-cro-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-14.de.7",
+  "d": "2026-12-14",
+  "r": "de",
+  "k": "Sport",
+  "q": "Gegen welchen Verein erzielte der VfL Bochum am 14. Dezember 2026 in der 2. Bundesliga laut Spielbericht sehenswerte Tore?",
+  "a": "1. FC Heidenheim",
+  "w": [
+   "Hannover 96",
+   "Fortuna Düsseldorf",
+   "1. FC Nürnberg"
+  ],
+  "i": "Der Spielbericht spricht von „Traumtoren“.",
+  "src": "https://www.sportschau.de/fussball/bundesliga2/bochum-begeistert-fans-mit-traumtoren-gegen-heidenheim,spielbericht-bochum-heidenheim-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-14.welt.1",
+  "d": "2026-12-14",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Welches Gründungsmitglied der G20 wurde von US-Präsident Trump vom Gipfel in Miami im Dezember 2026 ausgeladen?",
+  "a": "Südafrika",
+  "w": [
+   "Brasilien",
+   "Indonesien",
+   "Argentinien"
+  ],
+  "i": "Der Gipfel fand in Doral nahe Miami im US-Bundesstaat Florida statt.",
+  "src": "https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-14.welt.2",
+  "d": "2026-12-14",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wer wurde laut vorläufigen Ergebnissen im Dezember 2026 zum Präsidenten der abtrünnigen Region Transnistrien in Moldau gewählt?",
+  "a": "Vitali Neagu",
+  "w": [
+   "Wadim Krasnoselski",
+   "Igor Dodon",
+   "Maia Sandu"
+  ],
+  "i": "Neagu war bisher stellvertretender Regierungschef der international nicht anerkannten Region.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
+  "p": 2
+ },
+ {
+  "id": "2026-12-14.welt.3",
+  "d": "2026-12-14",
+  "r": "welt",
+  "k": "Wirtschaft",
+  "q": "Welches Handelsabkommen im Wert von 500 Millionen US-Dollar verkündeten Narendra Modi und Donald Trump am 14. Dezember 2026 beim G20-Gipfel in Florida?",
+  "a": "Ein Handelsabkommen zwischen Indien und den USA",
+  "w": [
+   "Ein Handelsabkommen zwischen Indien und China",
+   "Ein Handelsabkommen zwischen den USA und Brasilien",
+   "Ein Handelsabkommen zwischen Indien und Japan"
+  ],
+  "i": "Die Unterzeichnung fand am Rande des Gipfels in Doral statt.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
+  "p": 2
+ },
+ {
+  "id": "2026-12-14.welt.4",
+  "d": "2026-12-14",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Welche Region Chinas wurde Mitte Dezember 2026 von einem Erdbeben mit mehr als 60 Toten erschüttert?",
+  "a": "Der Nordwesten",
+  "w": [
+   "Der Südosten",
+   "Der Nordosten",
+   "Die Insel Hainan"
+  ],
+  "i": "Schnee und Erdrutsche erschwerten die Rettungsarbeiten.",
+  "src": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-14.welt.5",
+  "d": "2026-12-14",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "In welchem Land stieg im Dezember 2026 nach einer Explosion in einer Sprengstofffabrik die Zahl der Todesopfer auf 14?",
+  "a": "Serbien",
+  "w": [
+   "Bosnien und Herzegowina",
+   "Kroatien",
+   "Bulgarien"
+  ],
+  "i": "Über die Ursache des Unglücks wurde noch spekuliert.",
+  "src": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-tote-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-14.welt.6",
+  "d": "2026-12-14",
+  "r": "welt",
+  "k": "Umwelt",
+  "q": "Welches Land rief am 14. Dezember 2026 wegen vieler Dengue-Infektionen im Zusammenhang mit El Niño einen 90-tägigen landesweiten Gesundheitsnotstand aus?",
+  "a": "Peru",
+  "w": [
+   "Chile",
+   "Kolumbien",
+   "Bolivien"
+  ],
+  "i": "Das Gesundheitsministerium zählte 2026 bis 10. Dezember 154.415 Fälle und 193 Todesfälle.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
+  "p": 2
+ },
+ {
+  "id": "2026-12-14.welt.7",
+  "d": "2026-12-14",
+  "r": "welt",
+  "k": "Wissenschaft",
+  "q": "In welcher Stadt absolvierte im Dezember 2026 ein elektrisches Flugtaxi seinen ersten Testflug vom Flughafen zur Dubai Marina?",
+  "a": "Dubai",
+  "w": [
+   "Abu Dhabi",
+   "Doha",
+   "Riad"
+  ],
+  "i": "Kronprinz Hamdan bin Mohammed Al Maktoum gab den erfolgreichen Testflug bekannt.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
+  "p": 2
+ },
+ {
+  "id": "2026-12-14.welt.8",
+  "d": "2026-12-14",
+  "r": "welt",
+  "k": "Kultur",
+  "q": "Welches Wort erklärte das Wörterbuch Merriam-Webster für 2026 zum Wort des Jahres?",
+  "a": "„Agency“",
+  "w": [
+   "„Resilience“",
+   "„Authentic“",
+   "„Algorithm“"
+  ],
+  "i": "Merriam-Webster ist ein bekanntes amerikanisches Wörterbuch.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
+  "p": 1
+ },
+ {
+  "id": "2026-12-14.welt.9",
+  "d": "2026-12-14",
+  "r": "welt",
+  "k": "Gesellschaft",
+  "q": "Welcher indigene Anführer, der Päpste und Monarchen traf, starb im Dezember 2026 und wurde als „Hüter des Amazonas“ bezeichnet?",
+  "a": "Raoni Metuktire",
+  "w": [
+   "Davi Kopenawa",
+   "Ailton Krenak",
+   "Sônia Guajajara"
+  ],
+  "i": "Metuktire war ein international bekannter Fürsprecher des Regenwalds.",
+  "src": "https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-14.welt.10",
+  "d": "2026-12-14",
+  "r": "welt",
+  "k": "Sport",
+  "q": "Von welchem Teamchef trennte sich Ferrari im Dezember 2026 nach einer Saison voller Streit?",
+  "a": "Frédéric Vasseur",
+  "w": [
+   "Christian Horner",
+   "Toto Wolff",
+   "Andrea Stella"
+  ],
+  "i": "Ferrari und Vasseur gingen laut Sportschau im Streit auseinander.",
+  "src": "https://www.sportschau.de/motorsport/formel1/ferrari-und-teamchef-vasseur-trennen-sich-nach-zoff-saison,vasseur-ferrari-trennung-100.html",
+  "p": 2
  }
 ]
