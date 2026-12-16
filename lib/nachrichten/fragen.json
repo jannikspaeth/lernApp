@@ -12718,5 +12718,277 @@
   "i": "Ferrari und Vasseur gingen laut Sportschau im Streit auseinander.",
   "src": "https://www.sportschau.de/motorsport/formel1/ferrari-und-teamchef-vasseur-trennen-sich-nach-zoff-saison,vasseur-ferrari-trennung-100.html",
   "p": 2
+ },
+ {
+  "id": "2026-12-15.de.1",
+  "d": "2026-12-15",
+  "r": "de",
+  "k": "Recht",
+  "q": "Welches Gericht entschied am 15. Dezember 2026 im Streit um vom Bund bestellte, aber nicht bezahlte Corona-Masken teilweise zugunsten des Bundes?",
+  "a": "Bundesgerichtshof",
+  "w": [
+   "Bundesverfassungsgericht",
+   "Bundesverwaltungsgericht",
+   "Bundesarbeitsgericht"
+  ],
+  "i": "Der Bundesgerichtshof sprach dem Bund im Maskenstreit einen Teilerfolg zu.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/corona-maskenbeschaffung-bgh-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-15.de.2",
+  "d": "2026-12-15",
+  "r": "de",
+  "k": "Politik",
+  "q": "Wer gab am 15. Dezember 2026 als Ministerpräsident von Sachsen-Anhalt eine Regierungserklärung ab?",
+  "a": "Ulrich Siegmund",
+  "w": [
+   "Reiner Haseloff",
+   "Sven Schulze",
+   "Alice Weidel"
+  ],
+  "i": "Siegmund kündigte einen Kurswechsel und Sparmaßnahmen an; die Rede wurde als vage kritisiert.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-15.de.3",
+  "d": "2026-12-15",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Wie viele Vorschläge legte eine Expertenkommission am 15. Dezember 2026 für den Umbau des deutschen Gesundheitssystems vor?",
+  "a": "76",
+  "w": [
+   "26",
+   "46",
+   "112"
+  ],
+  "i": "Die Vorschläge sollen für mehr Gesundheit und stabile Beiträge sorgen.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/expertenkommission-vorschlaege-reform-gesundheit-finanzierung-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-15.de.4",
+  "d": "2026-12-15",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Welche Saturn-Filiale soll nach Plänen vom Dezember 2026 als einzige in einer deutschen Innenstadt bis Frühjahr 2027 bestehen bleiben?",
+  "a": "Berlin Alexanderplatz",
+  "w": [
+   "Hamburg Mönckebergstraße",
+   "Köln Hohe Straße",
+   "München Marienplatz"
+  ],
+  "i": "Alle anderen Saturn-Filialen in deutschen Innenstädten sollen voraussichtlich bis zum Frühjahr 2027 verschwinden.",
+  "src": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-15.de.5",
+  "d": "2026-12-15",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welche Runde erreichte die deutsche Frauen-Handballnationalmannschaft am 15. Dezember 2026 bei der Europameisterschaft mit einem Remis?",
+  "a": "Das Halbfinale",
+  "w": [
+   "Das Finale",
+   "Das Viertelfinale",
+   "Das Spiel um Platz drei"
+  ],
+  "i": "Frankreich patzte, sodass Deutschland das Remis für den Halbfinaleinzug reichte.",
+  "src": "https://www.sportschau.de/handball/frauen-em/frankreich-patzt-deutschland-reicht-remis-fuers-halbfinale,haba-em-deutschland-vor-halbfinaleinzug-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-15.de.6",
+  "d": "2026-12-15",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welches Land liegt laut Sportschau im Dezember 2026 in der Pole Position, die Olympischen Winterspiele 2038 auszurichten?",
+  "a": "Schweiz",
+  "w": [
+   "Österreich",
+   "Frankreich",
+   "Schweden"
+  ],
+  "i": "Die Schweiz gilt bei der Vergabe der Winterspiele 2038 als Favorit.",
+  "src": "https://www.sportschau.de/olympia/olympische-winterspiele-2038-schweiz-auf-der-pole-position,winterspiele-schweiz-2038-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-15.de.7",
+  "d": "2026-12-15",
+  "r": "de",
+  "k": "Recht",
+  "q": "In welcher Stadt begann am 15. Dezember 2026 ein Terrorprozess wegen geplanter Anschläge mit Bezug zu einer Kölner Synagoge?",
+  "a": "Stockholm",
+  "w": [
+   "Göteborg",
+   "Kopenhagen",
+   "Oslo"
+  ],
+  "i": "Der Prozess in der schwedischen Hauptstadt hat Verbindungen nach Deutschland.",
+  "src": "https://www.tagesschau.de/ausland/prozessauftakt-geplante-anschlaege-koeln-malmoe-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-15.de.8",
+  "d": "2026-12-15",
+  "r": "de",
+  "k": "Umwelt",
+  "q": "Welchen Brennstoff will der Frankfurter Energieversorger Mainova im Dezember 2026 nach dem Abschied von der Kohle für seine neuen Gasturbinen-Anlagen nutzen?",
+  "a": "Erdgas",
+  "w": [
+   "Wasserstoff",
+   "Holzpellets",
+   "Uran"
+  ],
+  "i": "Mainova feierte den Abschied von der Kohle und setzt stattdessen auf Gas.",
+  "src": "https://www.tagesschau.de/wirtschaft/energie/gas-statt-kohle-mainova-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-15.welt.1",
+  "d": "2026-12-15",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Wie viele Kriegsgefangene umfasst insgesamt der am 15. Dezember 2026 begonnene Austausch zwischen Russland und der Ukraine?",
+  "a": "3.404",
+  "w": [
+   "1.340",
+   "2.404",
+   "4.904"
+  ],
+  "i": "Der erste Teil mit 500 Gefangenen fand in Gomel in Belarus statt; es ist der größte Austausch des Krieges.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15",
+  "p": 3
+ },
+ {
+  "id": "2026-12-15.welt.2",
+  "d": "2026-12-15",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "In welchem Land töteten Drohnenangriffe im Dezember 2026 mindestens 160 Menschen in einem Ausbildungslager der Rapid Support Forces bei Nyala?",
+  "a": "Sudan",
+  "w": [
+   "Südsudan",
+   "Tschad",
+   "Libyen"
+  ],
+  "i": "Das Lager liegt in Süd-Darfur; rund 200 weitere Menschen wurden verletzt.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15",
+  "p": 3
+ },
+ {
+  "id": "2026-12-15.welt.3",
+  "d": "2026-12-15",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Wie viele Tote nannte die Bilanz am 15. Dezember 2026 für das Erdbeben in Ningxia und Gansu in China?",
+  "a": "62",
+  "w": [
+   "26",
+   "120",
+   "210"
+  ],
+  "i": "Zudem wurden über 150 Menschen verletzt.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15",
+  "p": 2
+ },
+ {
+  "id": "2026-12-15.welt.4",
+  "d": "2026-12-15",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Wie viele Tote hatte die Explosion in einer Kohlemine bei Asansol in Westbengalen (Indien) laut Bilanz vom 15. Dezember 2026?",
+  "a": "8",
+  "w": [
+   "3",
+   "15",
+   "25"
+  ],
+  "i": "Mehr als 50 Bergleute galten noch als eingeschlossen, die Rettung lief weiter.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15",
+  "p": 2
+ },
+ {
+  "id": "2026-12-15.welt.5",
+  "d": "2026-12-15",
+  "r": "welt",
+  "k": "Recht",
+  "q": "Welche Geschäftsfrau verurteilte das philippinische Antikorruptionsgericht am 15. Dezember 2026 wegen veruntreuter Malampaya-Gelder?",
+  "a": "Janet Lim-Napoles",
+  "w": [
+   "Imelda Marcos",
+   "Leila de Lima",
+   "Gloria Arroyo"
+  ],
+  "i": "Sie erhielt Haftstrafen von bis zu 40 Jahren; verurteilt wurden auch Mitarbeiter und frühere Beamte.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15",
+  "p": 2
+ },
+ {
+  "id": "2026-12-15.welt.6",
+  "d": "2026-12-15",
+  "r": "welt",
+  "k": "Wissenschaft",
+  "q": "In welcher Stadt traf sich die Europäische Weltraumorganisation ESA im Dezember 2026 zu einer Tagung über eigenständige bemannte Raumfahrt?",
+  "a": "Rom",
+  "w": [
+   "Paris",
+   "Köln",
+   "Brüssel"
+  ],
+  "i": "Europa will damit den Grundstein für eigene bemannte Raumfahrt legen.",
+  "src": "https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-15.welt.7",
+  "d": "2026-12-15",
+  "r": "welt",
+  "k": "Sport",
+  "q": "Welche Mannschaft beendete bei der Handball-Europameisterschaft der Frauen im Dezember 2026 die Titelträume Dänemarks?",
+  "a": "Ungarn",
+  "w": [
+   "Norwegen",
+   "Frankreich",
+   "Schweden"
+  ],
+  "i": "Dänemark schied gegen Ungarn aus dem Titelrennen aus.",
+  "src": "https://www.sportschau.de/handball/frauen-em/ungarn-beendet-daenemarks-titeltraeume,handball-em-frauen-daenemark-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-15.welt.8",
+  "d": "2026-12-15",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wie viele Menschen begnadigte Venezuelas Übergangspräsidentin Rodríguez im Dezember 2026, darunter politische Gefangene?",
+  "a": "Mehr als 1.000",
+  "w": [
+   "Etwa 50",
+   "Rund 200",
+   "Knapp 400"
+  ],
+  "i": "Es war eine weitere Begnadigung politischer Gefangener.",
+  "src": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-15.welt.9",
+  "d": "2026-12-15",
+  "r": "welt",
+  "k": "Wirtschaft",
+  "q": "Mit welchen beiden Ländern unterzeichnete US-Präsident Trump im Dezember 2026 am Rande des G20-Gipfels milliardenschwere Handelsabkommen?",
+  "a": "Indien und Vietnam",
+  "w": [
+   "China und Japan",
+   "Brasilien und Mexiko",
+   "Südkorea und Thailand"
+  ],
+  "i": "Der G20-Gipfel fand in den USA statt.",
+  "src": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
+  "p": 2
  }
 ]
