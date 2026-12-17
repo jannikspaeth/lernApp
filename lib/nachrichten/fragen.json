@@ -1,21 +1,5 @@
 [
  {
-  "id": "2026-05-30.welt.1",
-  "d": "2026-05-30",
-  "r": "welt",
-  "k": "Politik",
-  "q": "Wer gewann im Mai 2026 mit der Labour-Partei zum vierten Mal in Folge die Parlamentswahl in Malta?",
-  "a": "Robert Abela",
-  "w": [
-   "Joseph Muscat",
-   "Bernard Grech",
-   "Lawrence Gonzi"
-  ],
-  "i": "Abela ist seit 2020 Premierminister des kleinsten EU-Staats.",
-  "src": "https://en.wikipedia.org/wiki/2026",
-  "p": 1
- },
- {
   "id": "2026-05-31.welt.1",
   "d": "2026-05-31",
   "r": "welt",
@@ -12990,5 +12974,229 @@
   "i": "Der G20-Gipfel fand in den USA statt.",
   "src": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
   "p": 2
+ },
+ {
+  "id": "2026-12-16.de.1",
+  "d": "2026-12-16",
+  "r": "de",
+  "k": "Politik",
+  "q": "Wer wurde am 16. Dezember 2026 von SPD-Präsidium und -Vorstand einstimmig als Co-Vorsitzender neben Manuela Schwesig nominiert?",
+  "a": "Hubertus Heil",
+  "w": [
+   "Lars Klingbeil",
+   "Boris Pistorius",
+   "Kevin Kühnert"
+  ],
+  "i": "Der ehemalige Arbeitsminister Heil soll gemeinsam mit Schwesig die SPD als Doppelspitze führen.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-16.de.2",
+  "d": "2026-12-16",
+  "r": "de",
+  "k": "Politik",
+  "q": "Der Landtag welches Bundeslandes brachte am 16. Dezember 2026 mit den Stimmen von AfD und BSW die Kündigung von Medienstaatsverträgen auf den Weg?",
+  "a": "Sachsen-Anhalt",
+  "w": [
+   "Sachsen",
+   "Thüringen",
+   "Mecklenburg-Vorpommern"
+  ],
+  "i": "Die AfD-Fraktion wollte, dass Ministerpräsident Siegmund sieben medienrechtliche Staatsverträge kündigt.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-16.de.3",
+  "d": "2026-12-16",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Um wie viel Prozent verdienen Frauen in Deutschland laut einer Meldung vom Dezember 2026 im Schnitt weniger als Männer?",
+  "a": "Um 15 Prozent",
+  "w": [
+   "Um 5 Prozent",
+   "Um 25 Prozent",
+   "Um 35 Prozent"
+  ],
+  "i": "Bei Spitzenposten ist der Verdienstabstand weiterhin deutlich größer.",
+  "src": "https://www.tagesschau.de/wirtschaft/finanzen/gender-pay-gap-gesunken-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-16.de.4",
+  "d": "2026-12-16",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Was startete im Dezember 2026 in Deutschland, obwohl es bisher nur innerhalb des Landes gilt und an einer EU-weiten Lösung noch gearbeitet wird?",
+  "a": "Der digitale Führerschein",
+  "w": [
+   "Der digitale Personalausweis",
+   "Die elektronische Patientenakte",
+   "Das digitale Rezept"
+  ],
+  "i": "Eine europaweite Lösung für den digitalen Führerschein ist in Arbeit.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/digitaler-fuehrerschein-116.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-16.de.5",
+  "d": "2026-12-16",
+  "r": "de",
+  "k": "Sport",
+  "q": "Was erreichte die deutsche Frauen-Handballnationalmannschaft im Dezember 2026 nach dem Spiel gegen die Niederlande bei der Europameisterschaft?",
+  "a": "Den Gruppensieg",
+  "w": [
+   "Den Titelgewinn",
+   "Das Ausscheiden in der Vorrunde",
+   "Den zweiten Gruppenplatz"
+  ],
+  "i": "Durch den Gruppensieg geht Deutschland im weiteren Turnier Norwegen aus dem Weg.",
+  "src": "https://www.sportschau.de/handball/frauen-em/deutschland-holt-gruppensieg-und-geht-norwegen-aus-dem-weg,spielbericht-niederlande-deutschland-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-16.de.6",
+  "d": "2026-12-16",
+  "r": "de",
+  "k": "Sport",
+  "q": "Auf wie viele Teams wird die Fußball-WM nach einer Entscheidung des FIFA-Rats im Dezember 2026 nicht ausgeweitet?",
+  "a": "Auf 64 Teams",
+  "w": [
+   "Auf 56 Teams",
+   "Auf 72 Teams",
+   "Auf 96 Teams"
+  ],
+  "i": "Alle sechs Gastgeber sind automatisch dabei, eine Ausweitung auf 64 Teams gibt es nicht.",
+  "src": "https://www.sportschau.de/fussball/alle-sechs-gastgeber-dabei-keine-ausweitung-auf-64-teams,fifa-startplaetze-wm-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-16.welt.1",
+  "d": "2026-12-16",
+  "r": "welt",
+  "k": "Wirtschaft",
+  "q": "Welche Wirtschaftsgebiete unterzeichneten am 16. Dezember 2026 in Brüssel nach fast zwei Jahrzehnten Verhandlungen ein Freihandelsabkommen?",
+  "a": "Indien und die Europäische Union",
+  "w": [
+   "China und die Europäische Union",
+   "Indien und die USA",
+   "Japan und die Europäische Union"
+  ],
+  "i": "Das Abkommen schafft nach Angaben der tagesschau die größte Freihandelszone der Welt.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+  "p": 3
+ },
+ {
+  "id": "2026-12-16.welt.2",
+  "d": "2026-12-16",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wer gewann im Dezember 2026 die Parlamentswahl in Dominica und erhielt eine siebte Amtszeit als Premierminister?",
+  "a": "Roosevelt Skerrit",
+  "w": [
+   "Lennox Linton",
+   "Joseph Muscat",
+   "Keith Mitchell"
+  ],
+  "i": "Es war der sechste Wahlsieg der Labour-Partei in Folge.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+  "p": 2
+ },
+ {
+  "id": "2026-12-16.welt.3",
+  "d": "2026-12-16",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Was bot der ukrainische Präsident Selenskyj im Dezember 2026 für den Fall an, dass Russland seinen Angriffskrieg beendet?",
+  "a": "Seinen Rücktritt",
+  "w": [
+   "Neuwahlen im Folgejahr",
+   "Die Abgabe der Krim",
+   "Ein Referendum über die EU-Mitgliedschaft"
+  ],
+  "i": "Putin fordert seit Langem Neuwahlen in der Ukraine.",
+  "src": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-16.welt.4",
+  "d": "2026-12-16",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Wie viele Kriegsgefangene übergaben Russland und die Ukraine einander am 16. Dezember 2026 jeweils bei einem Austausch?",
+  "a": "502",
+  "w": [
+   "52",
+   "250",
+   "1.000"
+  ],
+  "i": "Es war ein weiterer Gefangenenaustausch zwischen beiden Ländern.",
+  "src": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-16.welt.5",
+  "d": "2026-12-16",
+  "r": "welt",
+  "k": "Gesellschaft",
+  "q": "Wie soll die britische Rundfunkgebühr ab 2028 laut Kulturministerin Lisa Nandy heißen?",
+  "a": "National Media Licence",
+  "w": [
+   "BBC Household Fee",
+   "Public Broadcasting Levy",
+   "National Television Tax"
+  ],
+  "i": "Die 180 Pfund teure Fernsehgebühr wird durch eine Abgabe von 150 Pfund für alle Haushalte ersetzt.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+  "p": 2
+ },
+ {
+  "id": "2026-12-16.welt.6",
+  "d": "2026-12-16",
+  "r": "welt",
+  "k": "Sport",
+  "q": "Wen besiegte Paris Saint-Germain im Dezember 2026 im Finale des FIFA-Interkontinentalpokals in Katar mit 2:0?",
+  "a": "Mamelodi Sundowns",
+  "w": [
+   "Flamengo",
+   "Al-Ahly",
+   "Pachuca"
+  ],
+  "i": "PSG gewann den Wettbewerb zum zweiten Mal in Folge.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+  "p": 2
+ },
+ {
+  "id": "2026-12-16.welt.7",
+  "d": "2026-12-16",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "In welchem indischen Bundesstaat stieg bis zum 16. Dezember 2026 die Zahl der Toten nach einer Explosion in der Chinakuri-Kohlemine auf 18?",
+  "a": "Westbengalen",
+  "w": [
+   "Jharkhand",
+   "Odisha",
+   "Chhattisgarh"
+  ],
+  "i": "Rund 50 Bergleute waren verschüttet worden; die Mine liegt bei Asansol.",
+  "src": "https://www.tagesschau.de/ausland/asien/indien-explosion-kohlemine-todesopfer-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-16.welt.8",
+  "d": "2026-12-16",
+  "r": "welt",
+  "k": "Umwelt",
+  "q": "Wodurch starben im Dezember 2026 in Kenia mindestens fünf Menschen an Milzbrand?",
+  "a": "Durch den Verzehr von Nilpferdfleisch",
+  "w": [
+   "Durch verseuchtes Trinkwasser",
+   "Durch Rindermilch",
+   "Durch Fisch aus dem Viktoriasee"
+  ],
+  "i": "Etwa 1.456 Menschen waren der Krankheit ausgesetzt, 23 wurden ins Krankenhaus gebracht.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+  "p": 1
  }
 ]
