@@ -1,21 +1,5 @@
 [
  {
-  "id": "2026-05-31.welt.1",
-  "d": "2026-05-31",
-  "r": "welt",
-  "k": "Politik",
-  "q": "In welchem Land begann im Mai 2026 die „Flamingo-Revolution“ gegen ein Luxusbauprojekt von Trumps Schwiegersohn Jared Kushner?",
-  "a": "Albanien",
-  "w": [
-   "Montenegro",
-   "Kroatien",
-   "Griechenland"
-  ],
-  "i": "Die Proteste richteten sich auch gegen die Regierung von Edi Rama.",
-  "src": "https://en.wikipedia.org/wiki/2026",
-  "p": 1
- },
- {
   "id": "2026-06-07.welt.1",
   "d": "2026-06-07",
   "r": "welt",
@@ -13198,5 +13182,309 @@
   "i": "Etwa 1.456 Menschen waren der Krankheit ausgesetzt, 23 wurden ins Krankenhaus gebracht.",
   "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
   "p": 1
+ },
+ {
+  "id": "2026-12-17.de.1",
+  "d": "2026-12-17",
+  "r": "de",
+  "k": "Recht",
+  "q": "Welches Gericht verurteilte am 17. Dezember 2026 den früheren Verkehrsminister Scheuer wegen Falschaussage zu einer Bewährungsstrafe?",
+  "a": "Das Landgericht Berlin",
+  "w": [
+   "Das Landgericht München",
+   "Das Oberlandesgericht Köln",
+   "Das Amtsgericht Passau"
+  ],
+  "i": "Es ging um eine Falschaussage im Untersuchungsausschuss zur Pkw-Maut.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-17.de.2",
+  "d": "2026-12-17",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Wie viele Menschen waren laut Statistischem Bundesamt Ende 2025 in Deutschland auf Pflege angewiesen?",
+  "a": "Etwa 6,4 Millionen",
+  "w": [
+   "Etwa 4,2 Millionen",
+   "Etwa 5,1 Millionen",
+   "Etwa 8,0 Millionen"
+  ],
+  "i": "Die Zahl der Pflegebedürftigen ist stark gestiegen, meldete das Statistische Bundesamt am 17. Dezember 2026.",
+  "src": "https://www.tagesschau.de/inland/gesellschaft/pflegebeduerftige-anzahl-gestiegen-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-17.de.3",
+  "d": "2026-12-17",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Wovon sieht das Robert Koch-Institut nach einer fast verdoppelten Fallzahl am 17. Dezember 2026 Anzeichen für den Beginn?",
+  "a": "Der Grippewelle",
+  "w": [
+   "Einer Corona-Welle",
+   "Eines Masern-Ausbruchs",
+   "Einer RSV-Welle bei Senioren"
+  ],
+  "i": "Die Zahl der Grippefälle hatte sich binnen kurzer Zeit fast verdoppelt.",
+  "src": "https://www.tagesschau.de/inland/gesellschaft/grippewelle-112.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-17.de.4",
+  "d": "2026-12-17",
+  "r": "de",
+  "k": "Recht",
+  "q": "Wer kann nach einem Urteil des Bundesgerichtshofs vom 17. Dezember 2026 beim Setzen von Cookies ohne Nutzerzustimmung ebenfalls haften?",
+  "a": "Auch Drittanbieter von Cookies",
+  "w": [
+   "Nur die Browserhersteller",
+   "Die Internetprovider der Nutzer",
+   "Die Besucher der Webseite"
+  ],
+  "i": "Cookies sind nur erlaubt, wenn die Nutzer zustimmen.",
+  "src": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-17.de.5",
+  "d": "2026-12-17",
+  "r": "de",
+  "k": "Sport",
+  "q": "Wer gewann am 17. Dezember 2026 überraschend die Weltcup-Abfahrt in Gröden?",
+  "a": "Dominik Paris",
+  "w": [
+   "Marco Odermatt",
+   "Aleksander Aamodt Kilde",
+   "Vincent Kriechmayr"
+  ],
+  "i": "Der Italiener Paris schlug unter anderem den Schweizer Odermatt.",
+  "src": "https://www.sportschau.de/wintersport/ski-alpin/paris-siegt-groeden-husarenritt-odermatt-geschlagen-dsv-starter-ueberzeugen,ski-alpin-groeden-abfahrt-donnerstag-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-17.de.6",
+  "d": "2026-12-17",
+  "r": "de",
+  "k": "Kultur",
+  "q": "Wozu verpflichtet das am 17. Dezember 2026 vom Bundestag beschlossene Gesetz Streamingdienste?",
+  "a": "Zu Investitionen, von denen der deutsche Film profitieren soll",
+  "w": [
+   "Zu einer Quote für Musik aus Europa",
+   "Zu einer Sondersteuer auf Abos",
+   "Zu einer Altersprüfung bei jedem Abruf"
+  ],
+  "i": "Streamingportale machen in Deutschland gute Geschäfte, daran soll die deutsche Filmbranche beteiligt werden.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-17.de.7",
+  "d": "2026-12-17",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Was beschloss die Europäische Zentralbank am 17. Dezember 2026 und erwartet dabei mehr Inflation?",
+  "a": "Sie erhöhte zum dritten Mal den Leitzins",
+  "w": [
+   "Sie senkte den Leitzins",
+   "Sie ließ den Leitzins unverändert",
+   "Sie begann ein neues Anleihekaufprogramm"
+  ],
+  "i": "Banken geben die höheren Leitzinsen zunehmend an Sparer weiter.",
+  "src": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-17.de.8",
+  "d": "2026-12-17",
+  "r": "de",
+  "k": "Politik",
+  "q": "Aus welchem Land soll das deutsche Heer laut einem am 17. Dezember 2026 gemeldeten Milliarden-Rüstungsdeal Raketen bekommen?",
+  "a": "Aus Israel",
+  "w": [
+   "Aus den USA",
+   "Aus Frankreich",
+   "Aus Südkorea"
+  ],
+  "i": "Später sollen die Raketen auch in Deutschland produziert werden.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-17.de.9",
+  "d": "2026-12-17",
+  "r": "de",
+  "k": "Umwelt",
+  "q": "Von wem wurde Mitte Dezember 2026 eine neue Klimaklage gegen den Energiekonzern RWE eingereicht?",
+  "a": "Von vier Menschen aus Peru",
+  "w": [
+   "Von Landwirten aus Chile",
+   "Von Inselbewohnern der Philippinen",
+   "Von Fischern aus Pakistan"
+  ],
+  "i": "Die Klage wurde in der Woche des 17. Dezember 2026 eingereicht.",
+  "src": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-17.welt.1",
+  "d": "2026-12-17",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Welcher Staat griff laut Berichten vom 17. Dezember 2026 innerhalb von 24 Stunden mindestens acht Tanker an – so viele wie an keinem Tag seit Kriegsbeginn?",
+  "a": "Iran",
+  "w": [
+   "Israel",
+   "Saudi-Arabien",
+   "Russland"
+  ],
+  "i": "Die Angriffe gehören zur Krise um die Straße von Hormus.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+  "p": 3
+ },
+ {
+  "id": "2026-12-17.welt.2",
+  "d": "2026-12-17",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wen verurteilte der philippinische Senat am 17. Dezember 2026 im Amtsenthebungsverfahren mit 15 zu 4 Stimmen und enthob sie damit des Amtes?",
+  "a": "Vizepräsidentin Sara Duterte",
+  "w": [
+   "Senatspräsidentin Imelda Marcos",
+   "Ex-Vizepräsidentin Leni Robredo",
+   "Ex-Präsidentin Gloria Arroyo"
+  ],
+  "i": "Sie darf zudem nie wieder ein öffentliches Amt bekleiden.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+  "p": 3
+ },
+ {
+  "id": "2026-12-17.welt.3",
+  "d": "2026-12-17",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Was will der britische Premierminister Andy Burnham laut Ankündigung vom 17. Dezember 2026 an die Stelle des House of Lords setzen?",
+  "a": "Einen gewählten Senat",
+  "w": [
+   "Eine erbliche Adelskammer",
+   "Einen vom König ernannten Kronrat",
+   "Einen per Los besetzten Bürgerrat"
+  ],
+  "i": "Das House of Lords ist 700 Jahre alt und nicht gewählt.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+  "p": 2
+ },
+ {
+  "id": "2026-12-17.welt.4",
+  "d": "2026-12-17",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wer überstimmte am 17. Dezember 2026 das Veto von US-Präsident Trump gegen das Gesetz zur Freigabe weiterer Epstein-Akten?",
+  "a": "Der US-Kongress",
+  "w": [
+   "Der Oberste Gerichtshof",
+   "Die Gouverneure der Bundesstaaten",
+   "Das Justizministerium"
+  ],
+  "i": "Nach dem Repräsentantenhaus stimmte auch der Senat dagegen, das Gesetz kann nun in Kraft treten.",
+  "src": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-17.welt.5",
+  "d": "2026-12-17",
+  "r": "welt",
+  "k": "Wirtschaft",
+  "q": "Welche britische Ladenkette wurde am 17. Dezember 2026 in letzter Minute vor der Schließung aller Filialen gerettet?",
+  "a": "Poundland",
+  "w": [
+   "Wilko",
+   "The Range",
+   "Primark"
+  ],
+  "i": "Etwa 10.500 Arbeitsplätze waren in Großbritannien und Irland bedroht.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+  "p": 2
+ },
+ {
+  "id": "2026-12-17.welt.6",
+  "d": "2026-12-17",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Auf wie viele Todesopfer stieg Mitte Dezember 2026 die Zahl nach der Explosion in einer Kohlemine bei Asansol in Indien?",
+  "a": "Auf 33",
+  "w": [
+   "Auf 12",
+   "Auf 21",
+   "Auf 48"
+  ],
+  "i": "Rettungskräfte fanden 15 weitere Leichen in der Mine in Westbengalen.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+  "p": 2
+ },
+ {
+  "id": "2026-12-17.welt.7",
+  "d": "2026-12-17",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "In welchem Land starben am 17. Dezember 2026 bei einem Erdrutsch nach Starkregen in Huancavelica 19 Menschen, darunter acht Kinder?",
+  "a": "In Peru",
+  "w": [
+   "In Kolumbien",
+   "In Bolivien",
+   "In Ecuador"
+  ],
+  "i": "Weitere zwölf Menschen wurden verletzt.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+  "p": 2
+ },
+ {
+  "id": "2026-12-17.welt.8",
+  "d": "2026-12-17",
+  "r": "welt",
+  "k": "Umwelt",
+  "q": "Welche jahrhundertealten Bäume sollten von Südafrika nach Georgien geschmuggelt werden, bis der Zoll den Coup verhinderte?",
+  "a": "Baobabs",
+  "w": [
+   "Olivenbäume",
+   "Mammutbäume",
+   "Zypressen"
+  ],
+  "i": "Fünf der gestohlenen Bäume wurden Mitte Dezember 2026 wieder eingepflanzt.",
+  "src": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-17.welt.9",
+  "d": "2026-12-17",
+  "r": "welt",
+  "k": "Recht",
+  "q": "Wen hatten zwei Iraner ausspioniert, die das Woolwich Crown Court in London am 17. Dezember 2026 zu vier und neun Jahren Haft verurteilte?",
+  "a": "Journalisten von Iran International",
+  "w": [
+   "Mitarbeiter britischer Atomanlagen",
+   "Diplomaten der US-Botschaft",
+   "Mitglieder des britischen Unterhauses"
+  ],
+  "i": "Sie spähten die Reporter aus, um den Revolutionsgarden zu helfen.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+  "p": 2
+ },
+ {
+  "id": "2026-12-17.welt.10",
+  "d": "2026-12-17",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Wie viele chinesische Bergarbeiter rettete das Militär von Mali nach eigenen Angaben am 17. Dezember 2026 nach einer Entführung?",
+  "a": "18",
+  "w": [
+   "5",
+   "40",
+   "60"
+  ],
+  "i": "Sie waren von zwei Bergbaustandorten in der Region Bougouni verschleppt worden.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+  "p": 2
  }
 ]
