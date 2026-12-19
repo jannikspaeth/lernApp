@@ -13486,5 +13486,277 @@
   "i": "Sie waren von zwei Bergbaustandorten in der Region Bougouni verschleppt worden.",
   "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
   "p": 2
+ },
+ {
+  "id": "2026-12-18.de.1",
+  "d": "2026-12-18",
+  "r": "de",
+  "k": "Politik",
+  "q": "Wie viele der 16 Bundesländer stimmten am 18. Dezember 2026 im Bundesrat für eine Bund-Länder-Arbeitsgruppe, die ein AfD-Verbotsverfahren prüfen soll?",
+  "a": "Zwölf",
+  "w": [
+   "Fünf",
+   "Acht",
+   "Alle 16"
+  ],
+  "i": "Der Bundesrat forderte die Bundesregierung damit auf, die Arbeitsgruppe einzurichten. Innenminister Dobrindt wollte sie offenbar nicht einberufen.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-18.de.2",
+  "d": "2026-12-18",
+  "r": "de",
+  "k": "Politik",
+  "q": "Wann tritt die Bundesversammlung zusammen, die den nächsten Bundespräsidenten wählt und Aigner am 18. Dezember 2026 offiziell als Kandidatin vorgeschlagen wurde?",
+  "a": "Am 30. Januar",
+  "w": [
+   "Am 15. Februar",
+   "Am 23. März",
+   "Am 1. Mai"
+  ],
+  "i": "Aigner wurde offiziell als Kandidatin vorgeschlagen, ihre Wahl gilt als sicher.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-18.de.3",
+  "d": "2026-12-18",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Welchen Anteil am Rüstungskonzern KNDS (u.a. Leopard 2) übernimmt der Bund laut Meldung vom 18. Dezember 2026?",
+  "a": "50 Prozent",
+  "w": [
+   "10 Prozent",
+   "25 Prozent",
+   "75 Prozent"
+  ],
+  "i": "Damit halten Deutschland und Frankreich gleich viele Anteile an dem Panzerhersteller.",
+  "src": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-18.de.4",
+  "d": "2026-12-18",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Aus welchem Land kommt laut einer Meldung vom 18. Dezember 2026 rund jedes vierte Auto, das in Deutschland die staatliche E-Auto-Kaufprämie erhält?",
+  "a": "China",
+  "w": [
+   "Japan",
+   "Südkorea",
+   "Indien"
+  ],
+  "i": "Die Prämie kommt damit auch zahlreichen Herstellern außerhalb Europas zugute.",
+  "src": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-18.de.5",
+  "d": "2026-12-18",
+  "r": "de",
+  "k": "Sport",
+  "q": "Gegen welche Mannschaft spielt die deutsche Handball-Nationalmannschaft der Frauen im EM-Finale, nachdem sie am 18. Dezember 2026 Ungarn besiegt hatte?",
+  "a": "Frankreich",
+  "w": [
+   "Dänemark",
+   "Montenegro",
+   "Schweden"
+  ],
+  "i": "Deutschland kämpfte sich im Halbfinale gegen Ungarn ins Finale.",
+  "src": "https://www.sportschau.de/handball/frauen-em/dhb-frauen-im-em-finale-gegen-frankreich,norwegen-frankreich-deutscher-finalgegner-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-18.de.6",
+  "d": "2026-12-18",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welchen routinierten Spieler schlug der junge Henry Coates am 18. Dezember 2026 bei der Darts-WM?",
+  "a": "Peter Wright",
+  "w": [
+   "Michael van Gerwen",
+   "Luke Littler",
+   "Gerwyn Price"
+  ],
+  "i": "Sportschau überschrieb den Bericht mit „Youngster Coates entzaubert Altstar Wright“.",
+  "src": "https://www.sportschau.de/darts/youngster-coates-entzaubert-altstar-wright,peter-wright-henry-coates-darts-wm-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-18.de.7",
+  "d": "2026-12-18",
+  "r": "de",
+  "k": "Sport",
+  "q": "Zu welcher Regel bekannte sich der DFB-Bundestag am 18. Dezember 2026 in einer Resolution?",
+  "a": "Zur 50+1-Regel",
+  "w": [
+   "Zur Abschaffung des Videobeweises",
+   "Zur Einführung einer Gehaltsobergrenze",
+   "Zu einer Europäischen Superliga"
+  ],
+  "i": "Die Regel sichert den Vereinen die Stimmenmehrheit gegenüber Investoren.",
+  "src": "https://www.sportschau.de/fussball/bundesliga/dfb-bekennt-sich-zu-501-regel,dfb-resolution-50-plus-1-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-18.de.8",
+  "d": "2026-12-18",
+  "r": "de",
+  "k": "Recht",
+  "q": "Welche Daten müssen nach einem Bundestagsbeschluss vom 18. Dezember 2026 künftig gespeichert werden?",
+  "a": "IP-Adressen",
+  "w": [
+   "Standortdaten von Handys",
+   "Inhalte von E-Mails",
+   "Kontoauszüge"
+  ],
+  "i": "Seit Jahren streitet die Politik über die Vorratsdatenspeicherung; nun wurde eine neue Regelung beschlossen.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-18.welt.1",
+  "d": "2026-12-18",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Was beschloss der UN-Sicherheitsrat am 18. Dezember 2026 für die UN-Friedenstruppe UNIFIL im Libanon?",
+  "a": "Ihren schrittweisen Abzug im Laufe des Jahres 2027",
+  "w": [
+   "Ihre Verdoppelung ab 2027",
+   "Ihre Verlegung nach Syrien",
+   "Eine Verlängerung ohne Änderung bis 2030"
+  ],
+  "i": "Die Blauhelme sollen in der Zwischenzeit weiter die libanesische Armee unterstützen.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+  "p": 3
+ },
+ {
+  "id": "2026-12-18.welt.2",
+  "d": "2026-12-18",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Welches Ziel in Saudi-Arabien griffen die Huthi am 18. Dezember 2026 laut Al Arabiya an?",
+  "a": "Ein Kraftwerk in der Provinz Dschasan",
+  "w": [
+   "Den Flughafen von Riad",
+   "Eine Ölraffinerie in Dschidda",
+   "Einen Hafen am Persischen Golf"
+  ],
+  "i": "Der Angriff gehört zum Konflikt zwischen den Huthi im Jemen und Saudi-Arabien.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+  "p": 2
+ },
+ {
+  "id": "2026-12-18.welt.3",
+  "d": "2026-12-18",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Auf wie viele Tote stieg die Zahl der Opfer der Explosion in einer Kohlemine bei Asansol in Indien, nachdem am 18. Dezember 2026 sechs weitere Leichen gefunden wurden?",
+  "a": "42",
+  "w": [
+   "12",
+   "75",
+   "120"
+  ],
+  "i": "Die Explosion hatte sich am Sonntag davor in Westbengalen ereignet.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+  "p": 3
+ },
+ {
+  "id": "2026-12-18.welt.4",
+  "d": "2026-12-18",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Wie viele Menschen starben am 18. Dezember 2026, als ein Boot mit 49 Migranten aus Libyen vor Lampedusa auf Felsen lief?",
+  "a": "15",
+  "w": [
+   "3",
+   "30",
+   "49"
+  ],
+  "i": "Unter den Toten waren sieben Kinder; 32 Menschen überlebten, zwei galten als vermisst.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+  "p": 2
+ },
+ {
+  "id": "2026-12-18.welt.5",
+  "d": "2026-12-18",
+  "r": "welt",
+  "k": "Recht",
+  "q": "Zu wie vielen Jahren Bundesgefängnis wurde Luigi Mangione am 18. Dezember 2026 für den Mord an UnitedHealthcare-Chef Brian Thompson verurteilt?",
+  "a": "Zu mehr als 35 Jahren",
+  "w": [
+   "Zu 10 Jahren",
+   "Zu lebenslanger Haft",
+   "Zum Tode"
+  ],
+  "i": "In New York drohen Mangione noch weitere Anklagen wegen der Tat.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+  "p": 3
+ },
+ {
+  "id": "2026-12-18.welt.6",
+  "d": "2026-12-18",
+  "r": "welt",
+  "k": "Recht",
+  "q": "In welchem Land wurden am 18. Dezember 2026 bei einer Schießerei nahe einer Moschee im Landkreis Zirkuh vier Menschen getötet?",
+  "a": "Iran",
+  "w": [
+   "Irak",
+   "Pakistan",
+   "Afghanistan"
+  ],
+  "i": "Neun weitere Menschen wurden verletzt, der Täter wurde festgenommen.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+  "p": 2
+ },
+ {
+  "id": "2026-12-18.welt.7",
+  "d": "2026-12-18",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Welche Gruppe stufte das US-Außenministerium am 18. Dezember 2026 als ausländische Terrororganisation ein?",
+  "a": "Maniac Murder Cult",
+  "w": [
+   "Antifa Ost",
+   "Atomwaffen Division",
+   "Proud Boys"
+  ],
+  "i": "Es handelt sich um eine neonazistische Gruppierung mit Bezug zur Ukraine.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+  "p": 1
+ },
+ {
+  "id": "2026-12-18.welt.8",
+  "d": "2026-12-18",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wie viele Kilometer lang ist der Grenzzaun, den Estland laut Meldung vom 18. Dezember 2026 an der Grenze zu Russland fertigstellte?",
+  "a": "91",
+  "w": [
+   "12",
+   "250",
+   "500"
+  ],
+  "i": "Estland hat damit seine Schutzanlagen an der Grenze zu Russland vollendet.",
+  "src": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-18.welt.9",
+  "d": "2026-12-18",
+  "r": "welt",
+  "k": "Wirtschaft",
+  "q": "Bis zu welchem Jahr sicherte sich Netflix laut Meldung vom 18. Dezember 2026 die US-Übertragungsrechte an Fußball-Weltmeisterschaften?",
+  "a": "2034",
+  "w": [
+   "2028",
+   "2030",
+   "2042"
+  ],
+  "i": "Netflix zahlt dafür mehrere Milliarden Dollar.",
+  "src": "https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html",
+  "p": 2
  }
 ]
