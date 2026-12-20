@@ -13758,5 +13758,293 @@
   "i": "Netflix zahlt dafür mehrere Milliarden Dollar.",
   "src": "https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html",
   "p": 2
+ },
+ {
+  "id": "2026-12-19.de.1",
+  "d": "2026-12-19",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Zum wievielten Mal jährte sich am 19. Dezember 2026 der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt am Breitscheidplatz?",
+  "a": "Zum zehnten Mal",
+  "w": [
+   "Zum fünften Mal",
+   "Zum fünfzehnten Mal",
+   "Zum zwanzigsten Mal"
+  ],
+  "i": "Am Jahrestag gab es in Berlin ein Gedenken an die Opfer des Anschlags.",
+  "src": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-19.de.2",
+  "d": "2026-12-19",
+  "r": "de",
+  "k": "Politik",
+  "q": "Wer bildet laut tagesschau vom 19. Dezember 2026 die SPD-Spitze, hinter der nun ein neues Personalpaket für die künftige Führung geschnürt wurde?",
+  "a": "Schwesig und Heil",
+  "w": [
+   "Klingbeil und Bas",
+   "Pistorius und Weil",
+   "Esken und Kühnert"
+  ],
+  "i": "Gemeint ist die Frage, wer künftig hinter der SPD-Spitze aus Schwesig und Heil stehen soll.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-19.de.3",
+  "d": "2026-12-19",
+  "r": "de",
+  "k": "Politik",
+  "q": "Auf welche Partei bezog sich das Bundesrats-Votum, in dem Hamburgs Erster Bürgermeister Tschentscher laut tagesschau vom 19. Dezember 2026 einen Auftrag an die Bundesregierung sah?",
+  "a": "AfD",
+  "w": [
+   "BSW",
+   "Die Linke",
+   "FDP"
+  ],
+  "i": "Tschentscher nannte das Votum ein starkes Signal an Innenminister Dobrindt und die Bundesregierung.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-19.de.4",
+  "d": "2026-12-19",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Auf welchen Antrieb steigen laut tagesschau vom 19. Dezember 2026 manche Landkreise im Nahverkehr wegen hoher Spritpreise statt Diesel um?",
+  "a": "Wasserstoff",
+  "w": [
+   "Erdgas",
+   "Biogas",
+   "Methanol"
+  ],
+  "i": "Die Frage ist, ob sich Wasserstoffbusse wirtschaftlich rechnen.",
+  "src": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-19.de.5",
+  "d": "2026-12-19",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welcher Klub verlor am 19. Dezember 2026 bei RB Leipzig die Tabellenführung der Fußball-Bundesliga?",
+  "a": "Borussia Dortmund",
+  "w": [
+   "Bayern München",
+   "VfB Stuttgart",
+   "Eintracht Frankfurt"
+  ],
+  "i": "Dortmund trat laut Sportschau in Leipzig harmlos auf und verlor auch die Nerven.",
+  "src": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-19.de.6",
+  "d": "2026-12-19",
+  "r": "de",
+  "k": "Sport",
+  "q": "Mit welchem Ergebnis endete das Bundesliga-Spiel zwischen Mainz 05 und dem 1. FC Köln am 19. Dezember 2026?",
+  "a": "2:2",
+  "w": [
+   "3:2",
+   "0:2",
+   "1:3"
+  ],
+  "i": "Köln holte nach einem 0:2-Rückstand in Mainz noch einen Punkt.",
+  "src": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-19.de.7",
+  "d": "2026-12-19",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welche Skispringerin verpasste am 19. Dezember 2026 beim Weltcup in Engelberg nur wegen der Japanerin Maruyama ihren ersten Weltcup-Sieg?",
+  "a": "Agnes Reisch",
+  "w": [
+   "Selina Freitag",
+   "Katharina Schmid",
+   "Juliane Seyfarth"
+  ],
+  "i": "Reisch wurde laut Sportschau knapp geschlagen.",
+  "src": "https://www.sportschau.de/wintersport/skispringen/maruyama-verhindert-ersten-weltcup-sieg-von-reisch,frauen-engelberg-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-19.de.8",
+  "d": "2026-12-19",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welcher deutsche Fußballer wurde am 19. Dezember 2026 mit Vancouver erstmals MLS-Champion?",
+  "a": "Thomas Müller",
+  "w": [
+   "Kai Havertz",
+   "Timo Werner",
+   "Leroy Sané"
+  ],
+  "i": "Müller holte mit Vancouver den Titel in der nordamerikanischen Profiliga MLS.",
+  "src": "https://www.sportschau.de/fussball/mehr-internationale-ligen/mueller-holt-mls-titel-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-19.de.9",
+  "d": "2026-12-19",
+  "r": "de",
+  "k": "Sport",
+  "q": "Wessen Treffer wurde laut Sportschau zum Tor des Monats November 2026 gewählt, ein Hacken-Volley durch die Beine?",
+  "a": "Jonathan Burkardt",
+  "w": [
+   "Deniz Undav",
+   "Serge Gnabry",
+   "Florian Wirtz"
+  ],
+  "i": "Die Sportschau gab das Ergebnis am 19. Dezember 2026 bekannt.",
+  "src": "https://www.sportschau.de/tor-des-monats/archiv/chronik20er/jonathan-burkardt-erzielt-tor-des-monats-november-2026,tdm-november-2026-104.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-19.welt.1",
+  "d": "2026-12-19",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "In welcher Provinz Saudi-Arabiens griffen die Huthi am 19. Dezember 2026 drei Kraftwerke an, darunter das in Al Madaya?",
+  "a": "Jazan",
+  "w": [
+   "Asir",
+   "Tabuk",
+   "Medina"
+  ],
+  "i": "Zugleich wurden bei saudischen Luftangriffen auf Sanaa laut Meldung sieben Menschen getötet.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19",
+  "p": 2
+ },
+ {
+  "id": "2026-12-19.welt.2",
+  "d": "2026-12-19",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Gegen die Regierung welches Ministerpräsidenten protestierten am 19. Dezember 2026 Tausende Anhänger Benjamin Netanjahus in Tel Aviv?",
+  "a": "Gadi Eisenkot",
+  "w": [
+   "Naftali Bennett",
+   "Jair Lapid",
+   "Benny Gantz"
+  ],
+  "i": "Bei Zusammenstößen wurden mindestens 43 Polizisten und 24 Demonstranten verletzt.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19",
+  "p": 3
+ },
+ {
+  "id": "2026-12-19.welt.3",
+  "d": "2026-12-19",
+  "r": "welt",
+  "k": "Gesellschaft",
+  "q": "Wie viele Festnahmen meldete Frankreichs Innenminister Laurent Nuñez am 19. Dezember 2026 bei den Protesten gegen hohe Preise?",
+  "a": "662",
+  "w": [
+   "66",
+   "1.620",
+   "6.200"
+  ],
+  "i": "An den Protesten nahmen rund 73.000 Menschen teil, 70.000 Sicherheitskräfte waren im Einsatz.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19",
+  "p": 3
+ },
+ {
+  "id": "2026-12-19.welt.4",
+  "d": "2026-12-19",
+  "r": "welt",
+  "k": "Recht",
+  "q": "Welcher US-Bundesstaat verklagte die US-Regierung laut tagesschau vom 19. Dezember 2026 wegen der Veröffentlichung weiterer Epstein-Akten?",
+  "a": "Oklahoma",
+  "w": [
+   "Texas",
+   "Florida",
+   "Ohio"
+  ],
+  "i": "Damit wächst der juristische Druck auf die Trump-Regierung.",
+  "src": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-19.welt.5",
+  "d": "2026-12-19",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "In welchem Meer wurden laut Rumänien am 19. Dezember 2026 erneut Handelsschiffe mit Drohnen angegriffen, wofür Rumänien Russland verantwortlich machte?",
+  "a": "Schwarzes Meer",
+  "w": [
+   "Ostsee",
+   "Mittelmeer",
+   "Kaspisches Meer"
+  ],
+  "i": "Rumänien wirft Russland die Angriffe vor.",
+  "src": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-19.welt.6",
+  "d": "2026-12-19",
+  "r": "welt",
+  "k": "Recht",
+  "q": "Zu welcher Haftstrafe verurteilte das Bundesgericht in New York Luigi Mangione laut tagesschau vom 19. Dezember 2026 rund zwei Jahre nach den tödlichen Schüssen?",
+  "a": "Mehr als 35 Jahre Haft",
+  "w": [
+   "Rund 5 Jahre Haft",
+   "Rund 15 Jahre Haft",
+   "Rund 20 Jahre Haft"
+  ],
+  "i": "Das Urteil fiel rund zwei Jahre nach den tödlichen Schüssen.",
+  "src": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-19.welt.7",
+  "d": "2026-12-19",
+  "r": "welt",
+  "k": "Sport",
+  "q": "Welcher Klub gewann am 19. Dezember 2026 dank Gakpo in der Premier League gegen Tottenham Hotspur?",
+  "a": "FC Liverpool",
+  "w": [
+   "Manchester City",
+   "FC Arsenal",
+   "Newcastle United"
+  ],
+  "i": "Gakpo ließ Liverpool laut Sportschau gegen die Spurs jubeln.",
+  "src": "https://www.sportschau.de/fussball/premier-league/gakpo-laesst-liverpool-gegen-die-spurs-jubeln,liverpool-tottenham-bericht-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-19.welt.8",
+  "d": "2026-12-19",
+  "r": "welt",
+  "k": "Wissenschaft",
+  "q": "Aus welchem Land stammt das KI-Unternehmen, das laut tagesschau vom 19. Dezember 2026 davor warnt, dass jedermann mithilfe von KI entwickelte Biowaffen bestellen kann?",
+  "a": "Ghana",
+  "w": [
+   "Kenia",
+   "Nigeria",
+   "Südafrika"
+  ],
+  "i": "Das Unternehmen warnt vor KI-Biowaffen auf Bestellung.",
+  "src": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-19.welt.9",
+  "d": "2026-12-19",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "In welchem Land wurden am 19. Dezember 2026 bei Zusammenstößen zwischen Anhängern der Awami-Liga und Sicherheitskräften mindestens sieben Menschen getötet?",
+  "a": "Bangladesch",
+  "w": [
+   "Pakistan",
+   "Sri Lanka",
+   "Nepal"
+  ],
+  "i": "Mindestens 62 weitere Menschen wurden verletzt.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19",
+  "p": 2
  }
 ]
