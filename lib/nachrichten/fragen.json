@@ -14046,5 +14046,277 @@
   "i": "Mindestens 62 weitere Menschen wurden verletzt.",
   "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19",
   "p": 2
+ },
+ {
+  "id": "2026-12-20.de.1",
+  "d": "2026-12-20",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welche Medaille gewann die deutsche Frauen-Handballnationalmannschaft bei der Europameisterschaft, deren Finale gegen Frankreich am 20. Dezember 2026 stattfand?",
+  "a": "Silber",
+  "w": [
+   "Gold",
+   "Bronze",
+   "Keine Medaille"
+  ],
+  "i": "Deutschland beendete die Handball-EM der Frauen mit Silber.",
+  "src": "https://www.sportschau.de/handball/frauen-em/deutschland,spielbericht-frankreich-deutschland-106.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-20.de.2",
+  "d": "2026-12-20",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welchen deutschen Spieler schickte die Engländerin Beau Greaves am 20. Dezember 2026 bei der Darts-WM nach Hause?",
+  "a": "Gabriel Clemens",
+  "w": [
+   "Martin Schindler",
+   "Ricardo Pietreczko",
+   "Max Hopp"
+  ],
+  "i": "Greaves gewann in der Partie neun Legs in Serie.",
+  "src": "https://www.sportschau.de/darts/neun-legs-in-serie-beau-greaves-schickt-gabriel-clemens-heim,sonntag-darts-wm-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-20.de.3",
+  "d": "2026-12-20",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welchen angeschlagenen deutschen Piloten besiegte Ammour am 20. Dezember 2026 im Viererbob in Cortina d'Ampezzo?",
+  "a": "Francesco Friedrich",
+  "w": [
+   "Johannes Lochner",
+   "Thorsten Margis",
+   "Kevin Kuske"
+  ],
+  "i": "Ammour hatte Friedrich zuvor bereits im Zweierbob geschlagen.",
+  "src": "https://www.sportschau.de/wintersport/bob/ammour-besiegt-angeschlagenen-friedrich-auch-im-vierer,bob-vierer-cortina-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-20.de.4",
+  "d": "2026-12-20",
+  "r": "de",
+  "k": "Politik",
+  "q": "Wer äußerte laut tagesschau am 20. Dezember 2026 als Bundesinnenminister Bedenken gegen eine in Auftrag gegebene Bund-Länder-Arbeitsgruppe in der Debatte um ein AfD-Verbotsverfahren?",
+  "a": "Alexander Dobrindt",
+  "w": [
+   "Boris Pistorius",
+   "Lars Klingbeil",
+   "Johann Wadephul"
+  ],
+  "i": "Özdemir drängte dagegen auf eine Zusammenarbeit von Bund und Ländern.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-20.de.5",
+  "d": "2026-12-20",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Was will Bundesverkehrsminister Steffen Bilger laut Meldung vom 20. Dezember 2026 an deutschen Bahnhöfen testen lassen?",
+  "a": "Ticketschranken",
+  "w": [
+   "Gepäckkontrollen",
+   "Bahnsteigkarten",
+   "Gesichtserkennung"
+  ],
+  "i": "Die Schranken sollen den Zugang zur Bahn regeln.",
+  "src": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-20.de.6",
+  "d": "2026-12-20",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Wen nahm die Polizei am 20. Dezember 2026 in Berlin zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche fest?",
+  "a": "Einen islamistischen Gefährder",
+  "w": [
+   "Einen Reichsbürger",
+   "Einen Linksextremisten",
+   "Eine Taschendiebbande"
+  ],
+  "i": "In Berlin herrschte erhöhte Alarmbereitschaft.",
+  "src": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-20.de.7",
+  "d": "2026-12-20",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Wie fiel das Weihnachtsgeschäft des deutschen Einzelhandels bis zum 20. Dezember 2026 laut tagesschau aus?",
+  "a": "Es enttäuschte erneut",
+  "w": [
+   "Es brach Rekorde",
+   "Es lag deutlich über dem Vorjahr",
+   "Es war ein Rekordjahr für Spielzeughändler"
+  ],
+  "i": "Einige Händler hofften noch auf Käufe in letzter Minute.",
+  "src": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-20.de.8",
+  "d": "2026-12-20",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Wie viele Netzbetreiber versorgen Deutschland laut tagesschau vom 20. Dezember 2026 mit Strom?",
+  "a": "Rund 850",
+  "w": [
+   "Rund 85",
+   "Rund 3.500",
+   "Rund 12.000"
+  ],
+  "i": "Die Struktur ist historisch gewachsen und oft ineffizient; Fusionen sind schwierig.",
+  "src": "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-20.welt.1",
+  "d": "2026-12-20",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Wogegen richtete sich der von der Hisbollah organisierte Protest in Beirut am 20. Dezember 2026, nach dem bei einer Schießerei ein Mensch getötet wurde?",
+  "a": "Gegen Pläne zur Entwaffnung der Hisbollah",
+  "w": [
+   "Gegen Steuererhöhungen",
+   "Gegen eine Verfassungsänderung",
+   "Gegen Stromausfälle"
+  ],
+  "i": "23 weitere Menschen wurden verletzt; die libanesische Armee nahm einen Verdächtigen fest.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20",
+  "p": 3
+ },
+ {
+  "id": "2026-12-20.welt.2",
+  "d": "2026-12-20",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Wie viele Menschen kamen am 20. Dezember 2026 bei einem Lagerhausbrand in Surat im indischen Gujarat ums Leben?",
+  "a": "Neun",
+  "w": [
+   "Drei",
+   "Neunzehn",
+   "Neunundzwanzig"
+  ],
+  "i": "Zudem wurde ein Feuerwehrmann verletzt.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20",
+  "p": 2
+ },
+ {
+  "id": "2026-12-20.welt.3",
+  "d": "2026-12-20",
+  "r": "welt",
+  "k": "Recht",
+  "q": "Welches Land richtete am 20. Dezember 2026 neun wegen Terrorismus Verurteilte hin, darunter die Täter eines Kirchenangriffs in Hamoud im Oktober?",
+  "a": "Jordanien",
+  "w": [
+   "Ägypten",
+   "Irak",
+   "Libanon"
+  ],
+  "i": "Unter den Hingerichteten war auch der Täter des Angriffs auf die sri-lankische Botschaft in Amman.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20",
+  "p": 2
+ },
+ {
+  "id": "2026-12-20.welt.4",
+  "d": "2026-12-20",
+  "r": "welt",
+  "k": "Sport",
+  "q": "Wer gewann am 20. Dezember 2026 den Riesenslalom der Skirennläufer in Alta Badia?",
+  "a": "Lucas Pinheiro Braathen",
+  "w": [
+   "Marco Odermatt",
+   "Henrik Kristoffersen",
+   "Loïc Meillard"
+  ],
+  "i": "Braathen siegte trotz Regens.",
+  "src": "https://www.sportschau.de/wintersport/ski-alpin/lucas-pinheiro-braathen-rast-zum-naechsten-sieg,ski-alpin-riesenslalom-alta-badia-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-20.welt.5",
+  "d": "2026-12-20",
+  "r": "welt",
+  "k": "Sport",
+  "q": "Welche Mannschaft holte bei der Handball-EM der Frauen am 20. Dezember 2026 nach einem Spiel mit 79 Toren gegen Norwegen die Bronzemedaille?",
+  "a": "Ungarn",
+  "w": [
+   "Dänemark",
+   "Schweden",
+   "Rumänien"
+  ],
+  "i": "Das Spiel um Platz drei war ein Torfestival.",
+  "src": "https://www.sportschau.de/handball/frauen-em/ungarn-holt-bronze-nach-79-tore-krimi-gegen-norwegen,spielbericht-norwegen-ungarn-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-20.welt.6",
+  "d": "2026-12-20",
+  "r": "welt",
+  "k": "Sport",
+  "q": "Welcher Stürmer von Real Madrid feierte am 20. Dezember 2026 seinen Geburtstag mit einer Gala beim Spiel in A Coruña?",
+  "a": "Kylian Mbappé",
+  "w": [
+   "Vinícius Júnior",
+   "Jude Bellingham",
+   "Erling Haaland"
+  ],
+  "i": "Real Madrid spielte an dem Tag in A Coruña.",
+  "src": "https://www.sportschau.de/fussball/la-liga-primera-division/mbappe-feiert-geburtstags-gala-bei-real-madrid,a-coruna-real-madrid-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-20.welt.7",
+  "d": "2026-12-20",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Gegen die Regierung welches Ministerpräsidenten protestierten am 20. Dezember 2026 Demonstranten in Tel Aviv, wobei es zu Zusammenstößen mit der Polizei kam?",
+  "a": "Gadi Eisenkot",
+  "w": [
+   "Benjamin Netanjahu",
+   "Naftali Bennett",
+   "Jair Lapid"
+  ],
+  "i": "Die Demonstranten blockierten auch eine Straße.",
+  "src": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-20.welt.8",
+  "d": "2026-12-20",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Wessen geplante Rückkehr (frühere Premierministerin) aus Indien löste Anfang Dezember 2026 tödliche Proteste in Bangladesch aus, weshalb der Grenzschutz am 20. Dezember 132 Einheiten in neun Distrikten einsetzte?",
+  "a": "Sheikh Hasina",
+  "w": [
+   "Muhammad Yunus",
+   "Tarique Rahman",
+   "Pervez Musharraf"
+  ],
+  "i": "Die Anhänger Hasinas lieferten sich Zusammenstöße mit Sicherheitskräften.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20",
+  "p": 2
+ },
+ {
+  "id": "2026-12-20.welt.9",
+  "d": "2026-12-20",
+  "r": "welt",
+  "k": "Wirtschaft",
+  "q": "Wie viele Banken in Bangladesch setzten am 20. Dezember 2026 aus Furcht vor Cyberangriffen ihre digitalen Bankdienste aus?",
+  "a": "Mindestens 17",
+  "w": [
+   "Mindestens 3",
+   "Mindestens 7",
+   "Mindestens 70"
+  ],
+  "i": "Zuvor waren drei Banken angegriffen worden; laut Behörde kamen dabei KI-Agenten zum Einsatz.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20",
+  "p": 1
  }
 ]
