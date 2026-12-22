@@ -14318,5 +14318,277 @@
   "i": "Zuvor waren drei Banken angegriffen worden; laut Behörde kamen dabei KI-Agenten zum Einsatz.",
   "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20",
   "p": 1
+ },
+ {
+  "id": "2026-12-21.de.1",
+  "d": "2026-12-21",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Welches Wirtschaftsinstitut ermittelte am 21. Dezember 2026, dass Pflegeheimbewohner in Deutschland erheblich mehr zahlen müssen als noch vor zwei Jahren?",
+  "a": "Das IW",
+  "w": [
+   "Das ifo-Institut",
+   "Das DIW",
+   "Das RWI"
+  ],
+  "i": "Die Analyse zeigt deutlich gestiegene Kosten für Heimplätze.",
+  "src": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-21.de.2",
+  "d": "2026-12-21",
+  "r": "de",
+  "k": "Politik",
+  "q": "Welcher Bundesinnenminister bremste im Dezember 2026 die Länderinitiative des Bundesrats für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens aus?",
+  "a": "Alexander Dobrindt",
+  "w": [
+   "Boris Pistorius",
+   "Johann Wadephul",
+   "Lars Klingbeil"
+  ],
+  "i": "Der Bundesrat will mit der Arbeitsgruppe die Erfolgschancen eines Verbotsverfahrens ausloten; die SPD brachte danach einen Kompromiss ins Gespräch.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-21.de.3",
+  "d": "2026-12-21",
+  "r": "de",
+  "k": "Politik",
+  "q": "Welche Reform kommt laut Bericht vom 21. Dezember 2026 in der schwarz-roten Koalition in Deutschland nicht mehr vor Weihnachten?",
+  "a": "Die Einkommensteuerreform",
+  "w": [
+   "Die Erbschaftsteuerreform",
+   "Die Bürgergeldreform",
+   "Die Wahlrechtsreform"
+  ],
+  "i": "Wie schon bei der Rente hält die Koalition ihren Zeitplan nicht ein.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-21.de.4",
+  "d": "2026-12-21",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Wann will die IG Metall im Tarifkonflikt bei Volkswagen laut Meldung vom 21. Dezember 2026 mit Warnstreiks den Druck erhöhen?",
+  "a": "Ab Jahresanfang",
+  "w": [
+   "Noch vor Weihnachten",
+   "Erst im Sommer 2027",
+   "Ab dem Frühjahr 2027"
+  ],
+  "i": "Die Fronten im Tarifkonflikt bei VW sind laut Bericht verhärtet.",
+  "src": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-21.de.5",
+  "d": "2026-12-21",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "In welchem Bundesland will die Deutsche Telekom laut Meldung vom 21. Dezember 2026 ihre erste „KI-Gigafactory“ errichten?",
+  "a": "Bayern",
+  "w": [
+   "Hessen",
+   "Nordrhein-Westfalen",
+   "Sachsen"
+  ],
+  "i": "Geplant ist ein riesiges KI-Rechenzentrum.",
+  "src": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-21.de.6",
+  "d": "2026-12-21",
+  "r": "de",
+  "k": "Recht",
+  "q": "Welche Neubewertung steht im neu aufgerollten Prozess um den Tod des Tunesiers Mahdi ben Nacer im Schwarzwald im Raum?",
+  "a": "Ein rassistischer Mord statt Totschlag",
+  "w": [
+   "Ein Unfall statt Totschlag",
+   "Notwehr statt Mord",
+   "Fahrlässige Tötung statt Mord"
+  ],
+  "i": "Ben Nacer starb durch einen Kopfschuss; der Prozess wird neu aufgerollt.",
+  "src": "https://www.tagesschau.de/inland/gesellschaft/getoeteter-tunesier-schwarzwald-prozess-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-21.de.7",
+  "d": "2026-12-21",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welcher deutsche Dartsspieler mit dem Spitznamen „Pikachu“ schied bei der Darts-WM im Dezember 2026 so früh aus wie noch nie?",
+  "a": "Ricardo Pietreczko",
+  "w": [
+   "Martin Schindler",
+   "Gabriel Clemens",
+   "Max Hopp"
+  ],
+  "i": "Pietreczko erreichte bei dieser WM so früh das Aus wie bei keiner seiner bisherigen Teilnahmen.",
+  "src": "https://www.sportschau.de/darts/ricardo-pikachu-pietreczko-scheidet-so-frueh-aus-wie-noch-nie,pikachu-darts-wm-aus-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-21.de.8",
+  "d": "2026-12-21",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welche Medaille gewann Deutschland bei der Handball-Europameisterschaft der Frauen im Dezember 2026?",
+  "a": "Silber",
+  "w": [
+   "Gold",
+   "Bronze",
+   "Keine Medaille"
+  ],
+  "i": "Die Sportschau-Analyse spricht von einem „Triumph in Silber“.",
+  "src": "https://www.sportschau.de/handball/frauen-em/ein-triumph-in-silber-und-ein-geschenk-fuer-die-fans,analyse-handball-em-deutschland-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-21.welt.1",
+  "d": "2026-12-21",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "In welcher sudanesischen Region (Stadt Nyala) wurden am 21. Dezember 2026 bei einem Drohnenangriff auf einen Markt und einen Fußballplatz über 43 Menschen getötet?",
+  "a": "Süd-Darfur",
+  "w": [
+   "Nord-Kordofan",
+   "Blauer Nil",
+   "Rotes Meer"
+  ],
+  "i": "Médecins Sans Frontières verurteilte den Angriff; unter den Toten waren zehn Kinder.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21",
+  "p": 3
+ },
+ {
+  "id": "2026-12-21.welt.2",
+  "d": "2026-12-21",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "In welchem Land starben am 21. Dezember 2026 bei einem Einsturz einer Goldmine laut Regierungsangaben mehr als 30 Menschen?",
+  "a": "Sudan",
+  "w": [
+   "Ghana",
+   "Mali",
+   "Tansania"
+  ],
+  "i": "Der Einsturz ereignete sich laut Regierungsbeamten in einer Goldmine.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21",
+  "p": 2
+ },
+ {
+  "id": "2026-12-21.welt.3",
+  "d": "2026-12-21",
+  "r": "welt",
+  "k": "Recht",
+  "q": "Wofür wurde Payton Gendron, der Täter des Anschlags von Buffalo 2022, im Dezember 2026 in den USA verurteilt?",
+  "a": "Für Bundes-Hassverbrechen",
+  "w": [
+   "Für Steuerhinterziehung",
+   "Für Waffenschmuggel",
+   "Für Hochverrat"
+  ],
+  "i": "Der rechtsextreme Täter hatte 2022 in Buffalo, New York, geschossen.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21",
+  "p": 2
+ },
+ {
+  "id": "2026-12-21.welt.4",
+  "d": "2026-12-21",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wen nominierte der philippinische Präsident Bongbong Marcos im Dezember 2026 als Vizepräsidenten, um die abgesetzte Sara Duterte zu ersetzen?",
+  "a": "Tito Sotto",
+  "w": [
+   "Manny Pacquiao",
+   "Leni Robredo",
+   "Francis Escudero"
+  ],
+  "i": "Duterte war nach einer Verurteilung im Amtsenthebungsverfahren wegen ungeklärten Vermögens abgesetzt worden.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21",
+  "p": 3
+ },
+ {
+  "id": "2026-12-21.welt.5",
+  "d": "2026-12-21",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Auf wen übertrug der libysche Armeekommandeur Khalifa Haftar im Dezember 2026 seine Führungsbefugnisse?",
+  "a": "Auf seinen Sohn Saddam Haftar",
+  "w": [
+   "Auf seinen Bruder Hassan Haftar",
+   "Auf Abdul Hamid Dbeibeh",
+   "Auf Aguila Saleh"
+  ],
+  "i": "Haftar führt die Libysche Nationalarmee.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21",
+  "p": 2
+ },
+ {
+  "id": "2026-12-21.welt.6",
+  "d": "2026-12-21",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wer soll das Amt des UN-Generalsekretärs ab Januar kommissarisch übernehmen, wie am 21. Dezember 2026 nominiert wurde?",
+  "a": "Catherine Pollard",
+  "w": [
+   "Amina Mohammed",
+   "Rebeca Grynspan",
+   "Michelle Bachelet"
+  ],
+  "i": "Pollard soll das Amt als Interimslösung ausüben.",
+  "src": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-21.welt.7",
+  "d": "2026-12-21",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Gegen welchen früheren serbischen Ministerpräsidenten wurde Ende 2026 wegen Korruptionsvorwürfen Untersuchungshaft angeordnet?",
+  "a": "Miloš Vučević",
+  "w": [
+   "Aleksandar Vučić",
+   "Ana Brnabić",
+   "Ivica Dačić"
+  ],
+  "i": "Der frühere Regierungschef wurde verhaftet.",
+  "src": "https://www.tagesschau.de/ausland/europa/serbien-vucevic-verhaftet-korruption-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-21.welt.8",
+  "d": "2026-12-21",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Was sollen mutmaßliche Agenten, die im Dezember 2026 in Polen gefasst wurden, laut Innenminister Siemoniak für das russische Militär geplant haben?",
+  "a": "Brandanschläge",
+  "w": [
+   "Cyberangriffe auf Banken",
+   "Entführungen",
+   "Attentate auf Politiker"
+  ],
+  "i": "Polens Innenminister Siemoniak nannte die Vorwürfe nach den Festnahmen.",
+  "src": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-21.welt.9",
+  "d": "2026-12-21",
+  "r": "welt",
+  "k": "Wissenschaft",
+  "q": "Welche App von Samsung wurde am 21. Dezember 2026 auf Galaxy-Geräten abgeschaltet, mit Verweis auf Google Discover?",
+  "a": "Samsung News",
+  "w": [
+   "Samsung Health",
+   "Samsung Wallet",
+   "Samsung Notes"
+  ],
+  "i": "Samsung hatte die Abschaltung angekündigt und leitet Nutzer zu Google Discover um.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21",
+  "p": 1
  }
 ]
