@@ -14846,5 +14846,277 @@
   "i": "Eisenkot dämpfte vor dem Treffen die Erwartungen.",
   "src": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
   "p": 2
+ },
+ {
+  "id": "2026-12-23.de.1",
+  "d": "2026-12-23",
+  "r": "de",
+  "k": "Politik",
+  "q": "Was soll ab Januar 2027 an den deutschen Grenzen laut Bericht vom 23. Dezember 2026 zunehmen, während feste Kontrollen weniger werden?",
+  "a": "Mobile Fahndungen",
+  "w": [
+   "Zollschranken",
+   "Schleierfahndungen per Drohne",
+   "Sperrzonen an Bahnhöfen"
+  ],
+  "i": "Ab Januar soll es weniger feste Kontrollen und mehr mobile Fahndungen geben.",
+  "src": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-23.de.2",
+  "d": "2026-12-23",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Um wie viel Prozent verbilligten sich Wohnimmobilien in Deutschland laut Statistischem Bundesamt im dritten Quartal 2026 – erstmals seit zwei Jahren?",
+  "a": "0,3 Prozent",
+  "w": [
+   "2,5 Prozent",
+   "5 Prozent",
+   "8 Prozent"
+  ],
+  "i": "Häuser und Wohnungen wurden im dritten Quartal erstmals seit zwei Jahren günstiger.",
+  "src": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-23.de.3",
+  "d": "2026-12-23",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Welcher Autohersteller darf sein Fahrassistenzsystem TAD seit dem 23. Dezember 2026 in Deutschland einsetzen?",
+  "a": "Tesla",
+  "w": [
+   "Volkswagen",
+   "BMW",
+   "Mercedes-Benz"
+  ],
+  "i": "Teslas dürfen in Deutschland ab sofort mit dem Fahrassistenzsystem TAD eingesetzt werden, einer Vorstufe des autonomen Fahrens.",
+  "src": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-23.de.4",
+  "d": "2026-12-23",
+  "r": "de",
+  "k": "Umwelt",
+  "q": "Wie wird das Wetter in Deutschland über die Weihnachtsfeiertage 2026 laut Vorhersage vom 23. Dezember?",
+  "a": "Nass, windig und mild",
+  "w": [
+   "Kalt und verschneit",
+   "Trocken und sonnig",
+   "Frostig mit klarem Himmel"
+  ],
+  "i": "Die Aussichten laden dazu ein, es sich zu Hause gemütlich zu machen.",
+  "src": "https://www.tagesschau.de/inland/nass-und-grau-wetter-ueber-weihnachten-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-23.de.5",
+  "d": "2026-12-23",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Welches Institut meldete am 23. Dezember 2026 einen deutlichen Anstieg der Grippe- und Corona-Fälle in Deutschland?",
+  "a": "Robert Koch-Institut",
+  "w": [
+   "Paul-Ehrlich-Institut",
+   "Max-Planck-Institut",
+   "Bundesinstitut für Risikobewertung"
+  ],
+  "i": "Laut RKI ist die hohe Zahl an Ansteckungen für die Jahreszeit aber üblich.",
+  "src": "https://www.tagesschau.de/inland/gesellschaft/rki-grippe-corona-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-23.de.6",
+  "d": "2026-12-23",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welcher Skispringer ersetzt Ende Dezember 2026 laut Aufgebot Hoffmann bei der Vierschanzentournee 2026/27?",
+  "a": "Karl Geiger",
+  "w": [
+   "Andreas Wellinger",
+   "Markus Eisenbichler",
+   "Stephan Leyhe"
+  ],
+  "i": "Geiger rückt statt Hoffmann ins Aufgebot für die Tournee.",
+  "src": "https://www.sportschau.de/wintersport/skispringen/geiger-statt-hoffmann-zur-tournee-freitag-geht-es-wirklich-besser,skispringen-aufgebot-vierschanzentournee-102.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-23.de.7",
+  "d": "2026-12-23",
+  "r": "de",
+  "k": "Sport",
+  "q": "Wer gewann am 23. Dezember 2026 bei der Darts-WM souverän gegen den Japaner Ryuta Arihara?",
+  "a": "Niko Springer",
+  "w": [
+   "Martin Schindler",
+   "Gabriel Clemens",
+   "Ricardo Pietreczko"
+  ],
+  "i": "Springer setzte sich bei der Darts-WM souverän durch.",
+  "src": "https://www.sportschau.de/darts/niko-springer-landet-spektakulaeren-sieg,spielbericht-darts-wm-niko-springer-ryuta-arihara-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-23.de.8",
+  "d": "2026-12-23",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Wie viel Geld spenden deutsche Unternehmen laut Bericht vom 23. Dezember 2026 jährlich ungefähr?",
+  "a": "Rund zwei Milliarden Euro",
+  "w": [
+   "Rund 200 Millionen Euro",
+   "Rund 800 Millionen Euro",
+   "Rund zehn Milliarden Euro"
+  ],
+  "i": "Die Unternehmen spenden dabei nicht ohne Grund.",
+  "src": "https://www.tagesschau.de/wirtschaft/unternehmen/spenden-engagement-wohlfahrt-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-23.welt.1",
+  "d": "2026-12-23",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wer soll laut Bericht vom 23. Dezember 2026 neuer Ministerpräsident Serbiens werden, der frühere Notenbankchef?",
+  "a": "Dejan Soskic",
+  "w": [
+   "Ana Brnabic",
+   "Miloš Vučević",
+   "Aleksandar Vulin"
+  ],
+  "i": "Der 59-Jährige soll sich für einen funktionierenden Rechtsstaat und gegen Korruption einsetzen, ist in der Studentenbewegung aber nicht unumstritten.",
+  "src": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-23.welt.2",
+  "d": "2026-12-23",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wie viele Milliarden Euro zahlte die EU Ende Dezember 2026 nach dem Regierungswechsel in Budapest an Ungarn aus?",
+  "a": "Rund neun Milliarden Euro",
+  "w": [
+   "Rund eine Milliarde Euro",
+   "Rund drei Milliarden Euro",
+   "Rund 20 Milliarden Euro"
+  ],
+  "i": "Die Auszahlung kommt aus dem EU-Wiederaufbaufonds.",
+  "src": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-23.welt.3",
+  "d": "2026-12-23",
+  "r": "welt",
+  "k": "Wirtschaft",
+  "q": "Auf den niedrigsten Stand seit wie vielen Jahren sank laut Bericht vom 23. Dezember 2026 die Ölförderung Russlands?",
+  "a": "17 Jahre",
+  "w": [
+   "5 Jahre",
+   "10 Jahre",
+   "30 Jahre"
+  ],
+  "i": "Russland ist der drittgrößte Ölproduzent der Welt.",
+  "src": "https://www.tagesschau.de/wirtschaft/energie/russland-oelfoerderung-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-23.welt.4",
+  "d": "2026-12-23",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wo empfing US-Präsident Trump Israels neuen Premier Eisenkot am 22. Dezember 2026 zum Antrittsbesuch?",
+  "a": "Auf seinem Anwesen in Florida",
+  "w": [
+   "Im Weißen Haus in Washington",
+   "In Camp David",
+   "In New York"
+  ],
+  "i": "Beide wollen den Iran-Krieg zunächst ruhen lassen.",
+  "src": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-23.welt.5",
+  "d": "2026-12-23",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Welches Land verfolgte und schoss am 23. Dezember 2026 mit Kampfflugzeugen ein unbekanntes Flugobjekt ab?",
+  "a": "Finnland",
+  "w": [
+   "Schweden",
+   "Norwegen",
+   "Estland"
+  ],
+  "i": "Vieles ist noch unklar.",
+  "src": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-23.welt.6",
+  "d": "2026-12-23",
+  "r": "welt",
+  "k": "Sport",
+  "q": "Welcher Verein gewann den italienischen Supercup im Dezember 2026 gegen Inter Mailand?",
+  "a": "Lazio Rom",
+  "w": [
+   "AC Mailand",
+   "Juventus Turin",
+   "SSC Neapel"
+  ],
+  "i": "Lazio holte den Titel gegen Inter.",
+  "src": "https://www.sportschau.de/fussball/serie-a/lazio-rom-holt-supercup-gegen-inter-mailand,lazio-rom-gewinnt-supercup-gegen-inter-mailand-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-23.welt.7",
+  "d": "2026-12-23",
+  "r": "welt",
+  "k": "Sport",
+  "q": "Welche Stadt bekommt laut Meldung vom 23. Dezember 2026 ein NBA-Team?",
+  "a": "Las Vegas",
+  "w": [
+   "Seattle",
+   "Mexiko-Stadt",
+   "Kansas City"
+  ],
+  "i": "Die Basketball-Liga NBA bekommt damit ein Team in Las Vegas.",
+  "src": "https://www.sportschau.de/basketball/nba/las-vegas-bekommt-nba-team,las-vegas-bekommt-nba-team-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-23.welt.8",
+  "d": "2026-12-23",
+  "r": "welt",
+  "k": "Wissenschaft",
+  "q": "Was ist in der Nacht vom 23. auf den 24. Dezember 2026 laut Bericht zu sehen, der größte des Jahres?",
+  "a": "Ein Supermond",
+  "w": [
+   "Eine totale Mondfinsternis",
+   "Ein Meteorstrom",
+   "Eine Sonnenfinsternis"
+  ],
+  "i": "Es ist der größte Vollmond des ganzen Jahres.",
+  "src": "https://www.tagesschau.de/wissen/weltraum/supermond-dezember-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-23.welt.9",
+  "d": "2026-12-23",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Welches Wetterphänomen zwang im Dezember 2026 in Paraguay Zehntausende zum Verlassen ihrer Häuser und löste tödliche Erdrutsche in Südamerika aus?",
+  "a": "El Niño",
+  "w": [
+   "La Niña",
+   "Ein Zyklon",
+   "Der Monsun"
+  ],
+  "i": "Südamerika kämpft mit den Auswirkungen von El Niño.",
+  "src": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
+  "p": 2
  }
 ]
