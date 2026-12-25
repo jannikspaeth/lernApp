@@ -1,21 +1,5 @@
 [
  {
-  "id": "2026-06-07.welt.1",
-  "d": "2026-06-07",
-  "r": "welt",
-  "k": "Politik",
-  "q": "Wer gewann im Juni 2026 knapp die Präsidentschaftsstichwahl in Peru?",
-  "a": "Keiko Fujimori",
-  "w": [
-   "Pedro Castillo",
-   "Dina Boluarte",
-   "Ollanta Humala"
-  ],
-  "i": "Fujimori, Tochter des früheren Präsidenten Alberto Fujimori, war zuvor dreimal in Stichwahlen gescheitert.",
-  "src": "https://en.wikipedia.org/wiki/2026",
-  "p": 1
- },
- {
   "id": "2026-06-08.welt.1",
   "d": "2026-06-08",
   "r": "welt",
@@ -15118,5 +15102,229 @@
   "i": "Südamerika kämpft mit den Auswirkungen von El Niño.",
   "src": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
   "p": 2
+ },
+ {
+  "id": "2026-12-24.de.1",
+  "d": "2026-12-24",
+  "r": "de",
+  "k": "Politik",
+  "q": "Was nannte Bundespräsident Steinmeier in seiner Weihnachtsansprache am 24. Dezember 2026 das beste Gegenmittel zu Hass und Wut?",
+  "a": "Dankbarkeit",
+  "w": [
+   "Gelassenheit",
+   "Mut",
+   "Geduld"
+  ],
+  "i": "Es war Steinmeiers letzte Weihnachtsansprache als Bundespräsident.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-24.de.2",
+  "d": "2026-12-24",
+  "r": "de",
+  "k": "Recht",
+  "q": "Welcher Verband kritisierte im Dezember 2026 die Einstellung eines verurteilten Straftäters als Büroleiter im Justizministerium von Sachsen-Anhalt?",
+  "a": "Der Richterbund",
+  "w": [
+   "Der Anwaltverein",
+   "Der Beamtenbund",
+   "Der Städtetag"
+  ],
+  "i": "Das Ministerium wird von einem AfD-Justizminister geführt; laut MDR wurde Felix Cassel als Büroleiter eingestellt.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-24.de.3",
+  "d": "2026-12-24",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Welches Ereignis im Februar 2026 löste bundesweit Entsetzen aus und steht im Hintergrund der im Dezember 2026 gemeldeten Zunahme von Angriffen auf Mitarbeiter der Deutschen Bahn?",
+  "a": "Der gewaltsame Tod eines Zugbegleiters",
+  "w": [
+   "Eine ICE-Entgleisung mit mehreren Toten",
+   "Ein Brandanschlag auf ein Stellwerk",
+   "Eine Geiselnahme in einem Fernzug"
+  ],
+  "i": "Die Zahl der Angriffe auf Bahn-Beschäftigte ist laut tagesschau gestiegen.",
+  "src": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-24.de.4",
+  "d": "2026-12-24",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Welche Regelungen löst nach Angaben vom 24. Dezember 2026 der Spritpreisdeckel im Jahr 2027 ab?",
+  "a": "Den „Tankrabatt“ und die 12-Uhr-Regel",
+  "w": [
+   "Die Pendlerpauschale und die Mautbefreiung",
+   "Das Deutschlandticket und die Kfz-Steuer",
+   "Die CO2-Abgabe und das Dieselprivileg"
+  ],
+  "i": "Eine Wirtschaftsweise erwartet, dass die Spritpreise nach Silvester kräftig steigen.",
+  "src": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-24.de.5",
+  "d": "2026-12-24",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Wen brachte ein Weihnachtsfest in Hamburg am 24. Dezember 2026 mit festlichem Essen, Musik und Geschenken zusammen?",
+  "a": "Einsame Senioren",
+  "w": [
+   "Obdachlose Jugendliche",
+   "Geflüchtete Familien",
+   "Alleinerziehende Eltern"
+  ],
+  "i": "Das Festmahl soll gegen die Einsamkeit im Alter helfen.",
+  "src": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-24.de.6",
+  "d": "2026-12-24",
+  "r": "de",
+  "k": "Wissenschaft",
+  "q": "Worauf reagiert Hopfen laut tagesschau im Dezember 2026 besonders empfindlich, weshalb die Brauwirtschaft Neuzüchtungen entwickelt?",
+  "a": "Auf die Erderwärmung",
+  "w": [
+   "Auf Mondphasen",
+   "Auf Funkwellen",
+   "Auf Streusalz"
+  ],
+  "i": "Klimaresistente Sorten sollen den Geschmack des Biers erhalten.",
+  "src": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-24.welt.1",
+  "d": "2026-12-24",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Mindestens wie viele Menschen starben nach Angaben vom 24. Dezember 2026 in den Tagen zuvor durch Unwetter und Regenfälle in Kinshasa?",
+  "a": "115",
+  "w": [
+   "15",
+   "45",
+   "350"
+  ],
+  "i": "Kinshasa ist die Hauptstadt der Demokratischen Republik Kongo.",
+  "src": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-24.welt.2",
+  "d": "2026-12-24",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Für wie lange sagten die Ukraine und Russland über Weihnachten 2026 zu, die Kämpfe auszusetzen?",
+  "a": "Für zwei Tage",
+  "w": [
+   "Für einen Tag",
+   "Für sieben Tage",
+   "Für dreißig Tage"
+  ],
+  "i": "Beide Seiten meldeten dennoch Verstöße; EU-Staatschefs forderten eine Verlängerung.",
+  "src": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-24.welt.3",
+  "d": "2026-12-24",
+  "r": "welt",
+  "k": "Wirtschaft",
+  "q": "Bis zu welchem Datum verlängerten die USA und China am 24. Dezember 2026 die Pause im Zoll- und Handelsstreit?",
+  "a": "Bis zum 10. Juli 2027",
+  "w": [
+   "Bis zum 1. Februar 2027",
+   "Bis zum 31. März 2027",
+   "Bis zum 31. Dezember 2027"
+  ],
+  "i": "Die Zölle bleiben damit weiter ausgesetzt.",
+  "src": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-24.welt.4",
+  "d": "2026-12-24",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Welche Diplomatin bestätigte die UN-Vollversammlung am 24. Dezember 2026 als kommissarische Generalsekretärin der Vereinten Nationen?",
+  "a": "Pollard",
+  "w": [
+   "Amina Mohammed",
+   "Rebeca Grynspan",
+   "Alicia Bárcena"
+  ],
+  "i": "Pollard übernimmt das Amt zunächst als Interimslösung.",
+  "src": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-24.welt.5",
+  "d": "2026-12-24",
+  "r": "welt",
+  "k": "Recht",
+  "q": "Welche Geräte verbot ein Gericht im Dezember 2026 in den Niederlanden wegen der Bedrohung der Privatsphäre?",
+  "a": "Meta-Brillen mit Kamera und Mikrofon",
+  "w": [
+   "Smartwatches mit Mikrofon",
+   "Drohnen mit Kamera",
+   "Dashcams in Autos"
+  ],
+  "i": "Das Gericht sah die Privatsphäre der Menschen bedroht.",
+  "src": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-24.welt.6",
+  "d": "2026-12-24",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Mindestens wie viele Bergleute wurden bis zum 24. Dezember 2026 aus einer von einer Sturzflut betroffenen Goldmine in Bolivien gerettet?",
+  "a": "25",
+  "w": [
+   "3",
+   "8",
+   "12"
+  ],
+  "i": "Mehr als 30 Kumpel waren eingeschlossen; die Rettung dauerte an.",
+  "src": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-24.welt.7",
+  "d": "2026-12-24",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "In welchem Land zündete ein Attentäter im Dezember 2026 während einer Trauerfeier in einem Dorf im Nordwesten eine Sprengstoffweste?",
+  "a": "Pakistan",
+  "w": [
+   "Bangladesch",
+   "Sri Lanka",
+   "Nepal"
+  ],
+  "i": "Bei dem Selbstmordanschlag starben mehrere Menschen.",
+  "src": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-24.welt.8",
+  "d": "2026-12-24",
+  "r": "welt",
+  "k": "Gesellschaft",
+  "q": "In welcher Stadt wird nach mehreren Jahren Krieg in der Region Weihnachten 2026 wieder gefeiert, mit trommelnden Pfadfindern?",
+  "a": "Bethlehem",
+  "w": [
+   "Nazareth",
+   "Hebron",
+   "Ramallah"
+  ],
+  "i": "Bethlehem im Westjordanland gilt als Geburtsstadt Jesu.",
+  "src": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
+  "p": 1
  }
 ]
