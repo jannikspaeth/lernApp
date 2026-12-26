@@ -1,21 +1,5 @@
 [
  {
-  "id": "2026-06-08.welt.1",
-  "d": "2026-06-08",
-  "r": "welt",
-  "k": "Katastrophen",
-  "q": "Welches Land wurde im Juni 2026 vom stärksten Erdbeben seit 1976 getroffen?",
-  "a": "Die Philippinen",
-  "w": [
-   "Japan",
-   "Indonesien",
-   "Taiwan"
-  ],
-  "i": "Das Beben der Stärke 7,8 auf Mindanao tötete über 100 Menschen.",
-  "src": "https://en.wikipedia.org/wiki/2026",
-  "p": 1
- },
- {
   "id": "2026-06-10.welt.1",
   "d": "2026-06-10",
   "r": "welt",
@@ -15325,6 +15309,246 @@
   ],
   "i": "Bethlehem im Westjordanland gilt als Geburtsstadt Jesu.",
   "src": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-25.de.1",
+  "d": "2026-12-25",
+  "r": "de",
+  "k": "Politik",
+  "q": "Wer hielt zu Weihnachten 2026 seine letzte Weihnachtsansprache als Bundespräsident?",
+  "a": "Frank-Walter Steinmeier",
+  "w": [
+   "Joachim Gauck",
+   "Christian Wulff",
+   "Horst Köhler"
+  ],
+  "i": "Steinmeier betonte in der Ansprache die Wehrhaftigkeit der Demokratie.",
+  "src": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-25.de.2",
+  "d": "2026-12-25",
+  "r": "de",
+  "k": "Politik",
+  "q": "Was betonte Bundespräsident Steinmeier in seiner letzten Weihnachtsansprache Ende Dezember 2026?",
+  "a": "Die Wehrhaftigkeit der Demokratie",
+  "w": [
+   "Die Notwendigkeit höherer Verteidigungsausgaben",
+   "Die Vorzüge einer EU-Erweiterung",
+   "Die Bedeutung der Klimaziele"
+  ],
+  "i": "Sein Leitsatz lautete sinngemäß: Unsere Demokratie sei stärker, als manche glauben.",
+  "src": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-25.de.3",
+  "d": "2026-12-25",
+  "r": "de",
+  "k": "Politik",
+  "q": "Welche Regierungskoalition zog Ende Dezember 2026 eine Jahresbilanz zu Gesundheit, Pflege und Rente?",
+  "a": "Schwarz-Rot",
+  "w": [
+   "Die Ampel-Koalition",
+   "Jamaika",
+   "Rot-Grün-Rot"
+  ],
+  "i": "Die tagesschau fragte, bei welchen Projekten die Koalition vorankam und wo nicht.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-25.de.4",
+  "d": "2026-12-25",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Wer rief zu Weihnachten 2026 in Botschaften zu mehr Zusammenhalt und weniger Ausgrenzung auf?",
+  "a": "Die Kirchen",
+  "w": [
+   "Die Gewerkschaften",
+   "Die Parteien im Bundestag",
+   "Die Sportverbände"
+  ],
+  "i": "Die Kirchen riefen in ihren Weihnachtsbotschaften zu mehr Mitgefühl auf.",
+  "src": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-25.de.5",
+  "d": "2026-12-25",
+  "r": "de",
+  "k": "Kultur",
+  "q": "Bei welchem Anbieter erscheint die neue Harry-Potter-Serie, die 30 Jahre nach dem ersten Buch die Geschichte des Zauberschülers erneut erzählt?",
+  "a": "HBO Max",
+  "w": [
+   "Netflix",
+   "Disney+",
+   "Amazon Prime Video"
+  ],
+  "i": "Die Serie kehrt zum 30-jährigen Jubiläum des ersten Harry-Potter-Buchs zurück.",
+  "src": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-25.de.6",
+  "d": "2026-12-25",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welche englische Fußballliga hatte Weihnachten 2026 wieder ein volles Programm samt Boxing Day?",
+  "a": "Die Premier League",
+  "w": [
+   "Die Bundesliga",
+   "Die Serie A",
+   "Die Primera División"
+  ],
+  "i": "Die Premier League spielt traditionell auch zwischen den Feiertagen.",
+  "src": "https://www.sportschau.de/fussball/premier-league/premier-league-2026-wieder-mit-vollem-weihnachtsprogramm,premier-league-boxing-day-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-25.welt.1",
+  "d": "2026-12-25",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Wessen Marschflugkörper wurde Ende Dezember 2026 laut dem finnischen Grenzschutz über Finnland abgeschossen?",
+  "a": "Russlands",
+  "w": [
+   "Belarus",
+   "Chinas",
+   "Schwedens"
+  ],
+  "i": "Das abgeschossene Flugobjekt war laut finnischem Grenzschutz ein russischer Marschflugkörper.",
+  "src": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-25.welt.2",
+  "d": "2026-12-25",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Zu welchem Anlass galt Ende Dezember 2026 im Krieg gegen die Ukraine eine befristete Waffenruhe?",
+  "a": "Weihnachten",
+  "w": [
+   "Neujahr",
+   "Ostern",
+   "Beginn von Friedensverhandlungen"
+  ],
+  "i": "Die Waffenruhe lief am Abend des 25. Dezember 2026 aus; Russland und die Ukraine warfen sich gegenseitig Verstöße vor.",
+  "src": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-25.welt.3",
+  "d": "2026-12-25",
+  "r": "welt",
+  "k": "Gesellschaft",
+  "q": "Wer feierte Weihnachten 2026 die Christmette im Petersdom?",
+  "a": "Papst Leo XIV.",
+  "w": [
+   "Papst Franziskus",
+   "Papst Benedikt XVI.",
+   "Papst Johannes Paul II."
+  ],
+  "i": "Leo XIV. rief in der Christmette zu Frieden in der Welt auf.",
+  "src": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-25.welt.4",
+  "d": "2026-12-25",
+  "r": "welt",
+  "k": "Gesellschaft",
+  "q": "Was solle laut Papst Leo XIV. in seiner Weihnachtspredigt 2026 statt Effizienz der Maßstab sein?",
+  "a": "Menschlichkeit",
+  "w": [
+   "Wirtschaftswachstum",
+   "Sicherheit",
+   "Tradition"
+  ],
+  "i": "Der Papst forderte einen Maßstab der Menschlichkeit und beklagte die Finsternis der zahlreichen Konflikte.",
+  "src": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-25.welt.5",
+  "d": "2026-12-25",
+  "r": "welt",
+  "k": "Gesellschaft",
+  "q": "Welcher Monarch sprach in seiner fünften Weihnachtsansprache 2026 unter anderem über Künstliche Intelligenz und Entfremdung?",
+  "a": "König Charles III.",
+  "w": [
+   "König Willem-Alexander",
+   "König Philippe",
+   "König Frederik X."
+  ],
+  "i": "Charles III. mahnte, das Verbindende nicht aus den Augen zu verlieren.",
+  "src": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-25.welt.6",
+  "d": "2026-12-25",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Für welche Technologie stimmte der US-Kongress im Dezember 2026 geplanten Exportbeschränkungen zu, denen Präsident Trump zustimmen will?",
+  "a": "Für KI-Chips",
+  "w": [
+   "Für Batterien",
+   "Für Seltene Erden",
+   "Für Drohnen"
+  ],
+  "i": "Der Kongress hatte den Beschränkungen für die Ausfuhr von KI-Chips am Montag zugestimmt.",
+  "src": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-25.welt.7",
+  "d": "2026-12-25",
+  "r": "welt",
+  "k": "Politik",
+  "q": "In welchem Land wird laut tagesschau 2027 neben Frankreich und Italien gewählt?",
+  "a": "Polen",
+  "w": [
+   "Niederlande",
+   "Österreich",
+   "Portugal"
+  ],
+  "i": "In den drei großen EU-Ländern wird 2027 gewählt; der Blick darauf ist sorgenvoll.",
+  "src": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-25.welt.8",
+  "d": "2026-12-25",
+  "r": "welt",
+  "k": "Wissenschaft",
+  "q": "An welcher Einrichtung machte ein Defekt Ende Dezember 2026 einen unerwarteten Außeneinsatz im Weltall nötig?",
+  "a": "An der Internationalen Raumstation ISS",
+  "w": [
+   "An der Raumstation Tiangong",
+   "Am Hubble-Weltraumteleskop",
+   "Am Lunar Gateway"
+  ],
+  "i": "Astronauten mussten wegen des Defekts außerplanmäßig ins All.",
+  "src": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-25.welt.9",
+  "d": "2026-12-25",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "In welchem Land fielen Ende Dezember 2026 wegen Wetterchaos tausende Flüge aus?",
+  "a": "In den USA",
+  "w": [
+   "In Kanada",
+   "In Japan",
+   "In Australien"
+  ],
+  "i": "Vor dem ersten Weihnachtsfeiertag war keine Beruhigung der Wetterlage in Sicht.",
+  "src": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
   "p": 1
  }
 ]
