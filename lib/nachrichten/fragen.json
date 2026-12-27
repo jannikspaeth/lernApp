@@ -15550,5 +15550,197 @@
   "i": "Vor dem ersten Weihnachtsfeiertag war keine Beruhigung der Wetterlage in Sicht.",
   "src": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
   "p": 1
+ },
+ {
+  "id": "2026-12-26.de.1",
+  "d": "2026-12-26",
+  "r": "de",
+  "k": "Politik",
+  "q": "Wen schickte die Bundespolizei am 26. Dezember 2026 nach wochenlangem Festsitzen am Münchner Flughafen zurück?",
+  "a": "Eine Syrerin und ihre Tochter",
+  "w": [
+   "Einen Afghanen und seinen Sohn",
+   "Eine Irakerin und ihre Mutter",
+   "Ein Ehepaar aus der Türkei"
+  ],
+  "i": "Die beiden hatten wochenlang um ihre Einreise nach Deutschland gekämpft, wurden aber zurück nach Syrien geschickt.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-26.de.2",
+  "d": "2026-12-26",
+  "r": "de",
+  "k": "Wissenschaft",
+  "q": "Wovor warnte Digitalminister Wildberger Ende Dezember 2026 im Zusammenhang mit Künstlicher Intelligenz?",
+  "a": "Vor einer Abhängigkeit von den USA und China",
+  "w": [
+   "Vor einem Mangel an Rechenzentren in Europa",
+   "Vor dem Verlust von Millionen Arbeitsplätzen bis 2030",
+   "Vor einem Verbot von KI in der EU"
+  ],
+  "i": "Gleichzeitig forderte Wildberger international verbindliche Regeln für KI.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-26.de.3",
+  "d": "2026-12-26",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Worüber informierte die tagesschau Ende Dezember 2026 mit Blick auf das Jahr 2027?",
+  "a": "Über Änderungen und Zuzahlungen für gesetzlich Krankenversicherte",
+  "w": [
+   "Über höhere Rentenbeiträge für Selbstständige",
+   "Über neue Regeln für das Deutschlandticket",
+   "Über eine Reform der Kfz-Steuer"
+  ],
+  "i": "Das Stück erklärt, wie viel Versicherte von Medikamenten bis zum Klinikaufenthalt im neuen Jahr zuzahlen müssen.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-26.de.4",
+  "d": "2026-12-26",
+  "r": "de",
+  "k": "Sport",
+  "q": "Bei welchem Spiel am Boxing Day 2026 patzte Torwart Donnarumma laut Sportschau erneut, ohne dass sein Team verlor?",
+  "a": "Newcastle gegen Manchester City",
+  "w": [
+   "Hull gegen Liverpool",
+   "Fulham gegen Brighton",
+   "Chelsea gegen Arsenal"
+  ],
+  "i": "Manchester City trotzte dem nächsten Patzer seines Torhüters Donnarumma.",
+  "src": "https://www.sportschau.de/fussball/premier-league/man-city-trotzt-naechstem-patzer-von-donnarumma,spielbericht-newcastle-man-city-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-26.welt.1",
+  "d": "2026-12-26",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Wie viele Menschen starben Ende Dezember 2026 etwa in Nigeria beim Ansturm auf Lebensmittelspenden?",
+  "a": "Etwa 40",
+  "w": [
+   "Etwa 4",
+   "Etwa 400",
+   "Etwa 4.000"
+  ],
+  "i": "Wohlhabende verteilen in Nigeria zu Feiertagen häufig Lebensmittel an Bedürftige, der Andrang ist oft groß.",
+  "src": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-26.welt.2",
+  "d": "2026-12-26",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Wie viele Menschen starben laut Meldung Ende Dezember 2026 bislang an Ebola in der DR Kongo?",
+  "a": "Mehr als 7.000",
+  "w": [
+   "Mehr als 700",
+   "Mehr als 70.000",
+   "Mehr als 700.000"
+  ],
+  "i": "Die Zahl der Ebola-Toten in der DR Kongo stieg weiter an.",
+  "src": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-26.welt.3",
+  "d": "2026-12-26",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "In welchem Land kamen Ende Dezember 2026 mindestens 17 Menschen durch Erdrutsche nach starken Regenfällen ums Leben?",
+  "a": "In Ecuador",
+  "w": [
+   "In Peru",
+   "In Kolumbien",
+   "In Bolivien"
+  ],
+  "i": "Starke Regenfälle hatten in Ecuador zu mehreren Erdrutschen geführt.",
+  "src": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-26.welt.4",
+  "d": "2026-12-26",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Wie viele Soldaten sollen bei einem Angriff von Boko Haram im Tschad Ende Dezember 2026 getötet worden sein?",
+  "a": "59",
+  "w": [
+   "9",
+   "159",
+   "590"
+  ],
+  "i": "Die Islamisten-Miliz Boko Haram griff Soldaten im Tschad an, es gab viele Tote.",
+  "src": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-26.welt.5",
+  "d": "2026-12-26",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Welches Land griff Ende Dezember 2026 kurz nach Ablauf einer Waffenruhe Kiew erneut mit Raketen an?",
+  "a": "Russland",
+  "w": [
+   "Belarus",
+   "Iran",
+   "Nordkorea"
+  ],
+  "i": "Selenskyj warnte anschließend vor neuen russischen Angriffen.",
+  "src": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-26.welt.6",
+  "d": "2026-12-26",
+  "r": "welt",
+  "k": "Umwelt",
+  "q": "Was ordnete Chile Ende Dezember 2026 wegen Umweltzerstörung an?",
+  "a": "Die Schließung einer Kupfermine eines britischen Bergbaukonzerns",
+  "w": [
+   "Das Verbot von Fracking",
+   "Die Sperrung eines Nationalparks",
+   "Den Stopp eines Staudamms"
+  ],
+  "i": "Aus der Mine traten seit Wochen giftige Flüssigkeiten aus.",
+  "src": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-26.welt.7",
+  "d": "2026-12-26",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Welches NATO-Land meldete Ende Dezember 2026 eine Luftraumverletzung durch ein russisches Flugzeug über der Ostsee?",
+  "a": "Finnland",
+  "w": [
+   "Schweden",
+   "Estland",
+   "Polen"
+  ],
+  "i": "Ein russisches Flugzeug drang über der Ostsee in den Luftraum des NATO-Staates ein.",
+  "src": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-26.welt.8",
+  "d": "2026-12-26",
+  "r": "welt",
+  "k": "Umwelt",
+  "q": "Wie viel Neuschnee wurde Ende Dezember 2026 in Teilen Österreichs erwartet?",
+  "a": "Bis zu einen Meter",
+  "w": [
+   "Bis zu zehn Zentimeter",
+   "Bis zu drei Meter",
+   "Bis zu 30 Zentimeter"
+  ],
+  "i": "Dazu herrschte hohe Lawinengefahr, einige Orte waren abgeschnitten.",
+  "src": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
+  "p": 1
  }
 ]
