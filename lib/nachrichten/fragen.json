@@ -1,21 +1,5 @@
 [
  {
-  "id": "2026-06-10.welt.1",
-  "d": "2026-06-10",
-  "r": "welt",
-  "k": "Kultur",
-  "q": "Welcher Turm der Sagrada Família in Barcelona wurde im Juni 2026 von Papst Leo XIV. eingeweiht – genau 100 Jahre nach Gaudís Tod?",
-  "a": "Der Turm Jesu Christi, der höchste Turm der Kirche",
-  "w": [
-   "Der Glockenturm des heiligen Josef",
-   "Der Turm der Jungfrau Maria",
-   "Der Turm des Evangelisten Lukas"
-  ],
-  "i": "Damit ist die Sagrada Família die höchste Kirche der Welt.",
-  "src": "https://en.wikipedia.org/wiki/2026",
-  "p": 2
- },
- {
   "id": "2026-06-11.welt.1",
   "d": "2026-06-11",
   "r": "welt",
@@ -15742,5 +15726,261 @@
   "i": "Dazu herrschte hohe Lawinengefahr, einige Orte waren abgeschnitten.",
   "src": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
   "p": 1
+ },
+ {
+  "id": "2026-12-27.de.1",
+  "d": "2026-12-27",
+  "r": "de",
+  "k": "Politik",
+  "q": "Binnen welcher Frist sollen Kassenpatienten nach den Plänen von Bundesgesundheitsminister Linnemann (Ende Dezember 2026) einen Facharzttermin bekommen?",
+  "a": "Sieben Tage",
+  "w": [
+   "Drei Tage",
+   "14 Tage",
+   "30 Tage"
+  ],
+  "i": "Die Krankenkassen kritisieren die geplante Sieben-Tage-Garantie für Facharzttermine.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-27.de.2",
+  "d": "2026-12-27",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Ab wann soll in Deutschland nach dem Auslaufen des Tankrabatts der Spritpreisdeckel greifen (Stand 27. Dezember 2026)?",
+  "a": "Ab dem 6. Januar",
+  "w": [
+   "Ab dem 1. Januar",
+   "Ab dem 15. Januar",
+   "Ab dem 1. Februar"
+  ],
+  "i": "Tankrabatt und 12-Uhr-Regel laufen zum Jahreswechsel aus, der Deckel greift erst danach.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-27.de.3",
+  "d": "2026-12-27",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Welcher Anteil der Industriebetriebe in Deutschland plant laut DIHK (Ende Dezember 2026) Stellenstreichungen?",
+  "a": "Jeder vierte",
+  "w": [
+   "Etwa jeder zehnte",
+   "Etwa jeder zweite",
+   "Fast alle"
+  ],
+  "i": "Die Angabe stammt aus einer Umfrage des Deutschen Industrie- und Handelskammertags (DIHK).",
+  "src": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-27.de.4",
+  "d": "2026-12-27",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Wer soll nach dem Stand vom 27. Dezember 2026 über ein Böllerverbot zu Silvester entscheiden?",
+  "a": "Die Bundesländer",
+  "w": [
+   "Der Bund",
+   "Die EU",
+   "Die Bundesärztekammer"
+  ],
+  "i": "Ein bundesweites Böllerverbot zu Silvester gibt es vorerst wohl nicht, es soll Ländersache werden.",
+  "src": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-27.de.5",
+  "d": "2026-12-27",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Welches Bundesland möchte Ende Dezember 2026 Modellregion für eine bessere Versorgung von Endometriose-Patientinnen werden?",
+  "a": "Das Saarland",
+  "w": [
+   "Bayern",
+   "Sachsen",
+   "Hamburg"
+  ],
+  "i": "Das Saarland plant eine Pilotregion, um die Versorgung der Betroffenen zu verbessern.",
+  "src": "https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-27.de.6",
+  "d": "2026-12-27",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welche Spielerin erreichte am 27. Dezember 2026 als erste Frau das Achtelfinale der Darts-WM?",
+  "a": "Greaves",
+  "w": [
+   "Ashton",
+   "Suzuki",
+   "Hedman"
+  ],
+  "i": "Greaves besiegte in der dritten Runde im Londoner Alexandra Palace Drayton und schrieb damit Geschichte.",
+  "src": "https://www.sportschau.de/darts/erste-frau-im-achtelfinale-greaves-schreibt-geschichte,darts-wm-dritte-runde-greaves-drayton-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-27.de.7",
+  "d": "2026-12-27",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welche historische Leistung gelang dem Darts-Spieler Schindler am 27. Dezember 2026 bei der WM im Alexandra Palace gegen Ratajski?",
+  "a": "Ein Neundarter",
+  "w": [
+   "Ein 170er-Finish",
+   "Ein Sieg in unter zehn Minuten",
+   "Ein Sieg ohne Satzverlust"
+  ],
+  "i": "Ein Neundarter ist das perfekte Leg mit nur neun Darts.",
+  "src": "https://www.sportschau.de/darts/historischer-neundarter-schindler-laesst-ally-pally-beben,darts-wm-dritte-runde-schindler-ratajski-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-27.de.8",
+  "d": "2026-12-27",
+  "r": "de",
+  "k": "Sport",
+  "q": "Was ist bei der Vierschanzentournee im Winter 2026/27 erstmals dabei?",
+  "a": "Skispringerinnen",
+  "w": [
+   "Ein Mixed-Teamwettbewerb",
+   "Eine fünfte Schanze",
+   "Ein Skiflug-Finale"
+  ],
+  "i": "Die Frauen schreiben bei der Tournee Geschichte.",
+  "src": "https://www.sportschau.de/wintersport/skispringen/endlich-vierschanzentournee-skispringerinnen-schreiben-geschichte,vierschanzentournee-vorschau-frauen-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-27.welt.1",
+  "d": "2026-12-27",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "In welchem Land kamen Ende Dezember 2026 bei einer Massenpanik auf einem Konzert mehr als 20 Menschen ums Leben?",
+  "a": "Kamerun",
+  "w": [
+   "Nigeria",
+   "Ghana",
+   "Kenia"
+  ],
+  "i": "Neben den Toten gab es weitere Verletzte; das Konzert fand in Jaunde statt.",
+  "src": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-27.welt.2",
+  "d": "2026-12-27",
+  "r": "welt",
+  "k": "Wissenschaft",
+  "q": "Was reparierten Astronauten bei ihrem ISS-Außeneinsatz am 27. Dezember 2026?",
+  "a": "Ein defektes Kühlsystem",
+  "w": [
+   "Ein Solarpanel",
+   "Eine Andockluke",
+   "Eine Antenne"
+  ],
+  "i": "Ein erster Anlauf war an Heiligabend gescheitert.",
+  "src": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-27.welt.3",
+  "d": "2026-12-27",
+  "r": "welt",
+  "k": "Umwelt",
+  "q": "In welchen südamerikanischen Ländern gab es Ende Dezember 2026 Hitzewelle bzw. Überschwemmungen?",
+  "a": "Hitze in Brasilien, Überschwemmungen in Paraguay",
+  "w": [
+   "Hitze in Chile, Überschwemmungen in Peru",
+   "Hitze in Argentinien, Überschwemmungen in Kolumbien",
+   "Hitze in Paraguay, Überschwemmungen in Brasilien"
+  ],
+  "i": "Die Extremwetterlage wird in Zusammenhang mit El Niño gesehen.",
+  "src": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-27.welt.4",
+  "d": "2026-12-27",
+  "r": "welt",
+  "k": "Gesellschaft",
+  "q": "Der wievielte Samstag in Folge war der 26. Dezember 2026, an dem in Israel Regierungsgegner auf die Straße gingen?",
+  "a": "Der dritte",
+  "w": [
+   "Der erste",
+   "Der siebte",
+   "Der zehnte"
+  ],
+  "i": "Es kam erneut zu Ausschreitungen in Tel Aviv, Premier Eisenkot und Präsident Herzog verurteilten die Gewalt.",
+  "src": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-27.welt.5",
+  "d": "2026-12-27",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Wie viele Menschen starben mindestens bei russischen Angriffen in der Ukraine am 27. Dezember 2026?",
+  "a": "Mindestens zwölf",
+  "w": [
+   "Mindestens zwei",
+   "Mindestens 50",
+   "Mindestens 100"
+  ],
+  "i": "Es waren erneute Angriffe mit mehreren Toten.",
+  "src": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-27.welt.6",
+  "d": "2026-12-27",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Wen tötete Israels Militär Ende Dezember 2026 bei einem Angriff im Libanon?",
+  "a": "Einen Hisbollah-Kommandeur",
+  "w": [
+   "Den Hamas-Chef",
+   "Einen Huthi-Anführer",
+   "Einen iranischen General"
+  ],
+  "i": "Es war der erste Angriff Israels seit Monaten und der erste unter Premier Eisenkot.",
+  "src": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-27.welt.7",
+  "d": "2026-12-27",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Gegen welches Land erhöhte die Trump-Regierung Ende Dezember 2026 den Druck, sodass vor einem möglichen Militäreinsatz gewarnt wurde?",
+  "a": "Kuba",
+  "w": [
+   "Venezuela",
+   "Nicaragua",
+   "Mexiko"
+  ],
+  "i": "Von den US-Demokraten kamen warnende Worte, Kubas Regierung gab sich entschlossen.",
+  "src": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-27.welt.8",
+  "d": "2026-12-27",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wer gilt als klarer Favorit bei der Präsidentschaftswahl in Serbien (Ende Dezember 2026)?",
+  "a": "Radomir Saicic",
+  "w": [
+   "Aleksandar Vucic",
+   "Milos Vucevic",
+   "Ivica Dacic"
+  ],
+  "i": "Saicic ist der Kandidat der Studentischen Liste.",
+  "src": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
+  "p": 2
  }
 ]
