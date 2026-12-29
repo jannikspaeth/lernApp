@@ -1,21 +1,5 @@
 [
  {
-  "id": "2026-06-11.welt.1",
-  "d": "2026-06-11",
-  "r": "welt",
-  "k": "Umwelt",
-  "q": "Welches Klimaphänomen im Pazifik rief die US-Wetterbehörde NOAA im Juni 2026 aus?",
-  "a": "El Niño",
-  "w": [
-   "La Niña",
-   "Den Golfstrom-Kollaps",
-   "Ein Ozonloch über Australien"
-  ],
-  "i": "Die NOAA hielt es für wahrscheinlich, dass es eines der stärksten seit 1950 wird.",
-  "src": "https://en.wikipedia.org/wiki/2026",
-  "p": 1
- },
- {
   "id": "2026-06-12.welt.1",
   "d": "2026-06-12",
   "r": "welt",
@@ -15981,6 +15965,230 @@
   ],
   "i": "Saicic ist der Kandidat der Studentischen Liste.",
   "src": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.de.1",
+  "d": "2026-12-28",
+  "r": "de",
+  "k": "Politik",
+  "q": "Welches Land war 2026 der größte Empfänger deutscher Rüstungsexporte, die die Bundesregierung in Rekordhöhe genehmigte?",
+  "a": "Ukraine",
+  "w": [
+   "Israel",
+   "Türkei",
+   "Polen"
+  ],
+  "i": "Deutschland genehmigte 2026 so viele Rüstungsexporte wie nie zuvor.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.de.2",
+  "d": "2026-12-28",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Welche Gewerkschaft lehnte Ende Dezember 2026 die ausgehandelte Tarifeinigung mit der Lufthansa ab?",
+  "a": "UFO (Flugbegleitende)",
+  "w": [
+   "Vereinigung Cockpit",
+   "Verdi",
+   "EVG"
+  ],
+  "i": "Die Kabinengewerkschaft UFO vertritt die Flugbegleiter; die Tarifeinigung ist damit gescheitert.",
+  "src": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.de.3",
+  "d": "2026-12-28",
+  "r": "de",
+  "k": "Politik",
+  "q": "Wessen Schutzstatus in Deutschland soll Ende Dezember 2026 verstärkt widerrufen werden, gestützt auf die veränderte Lage im Heimatland?",
+  "a": "Der von Syrern",
+  "w": [
+   "Der von Afghanen",
+   "Der von Ukrainern",
+   "Der von Irakern"
+  ],
+  "i": "In der syrischen Community in Deutschland sorgt das für Verunsicherung.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/schutzstatus-syrer-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.de.4",
+  "d": "2026-12-28",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "An welchem Tag begann Ende Dezember 2026 der Verkauf von Silvester-Pyrotechnik für den Privatgebrauch in Deutschland?",
+  "a": "29. Dezember",
+  "w": [
+   "27. Dezember",
+   "30. Dezember",
+   "31. Dezember"
+  ],
+  "i": "Welches Feuerwerk erlaubt ist und wo es verboten ist, erklärte die tagesschau am Vortag.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-28.de.5",
+  "d": "2026-12-28",
+  "r": "de",
+  "k": "Sport",
+  "q": "Wer war in der Qualifikation zum Auftaktspringen der Vierschanzentournee in Oberstdorf Ende Dezember 2026 der beste Deutsche?",
+  "a": "Karl Geiger",
+  "w": [
+   "Andreas Wellinger",
+   "Philipp Raimund",
+   "Pius Paschke"
+  ],
+  "i": "Karl Geiger sprang als bester Deutscher in Oberstdorf, andere Springer wie Lanisek und Hörl vermasselten die Qualifikation.",
+  "src": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-weltcup-qualifikation,vierschanzentournee-maenner-oberstdorf-qualifikation-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-28.de.6",
+  "d": "2026-12-28",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welchen Gegner besiegte der FC Bayern München Ende Dezember 2026 im Basketball-Bundesliga-Spitzenspiel?",
+  "a": "MHP Riesen Ludwigsburg",
+  "w": [
+   "Alba Berlin",
+   "Ratiopharm Ulm",
+   "Niners Chemnitz"
+  ],
+  "i": "Der Sieg beendete Krisengerüchte um die Bayern.",
+  "src": "https://www.sportschau.de/basketball/bundesliga/doch-keine-krise-bayern-gewinnen-bbl-spitzenspiel,spielbericht-bbl-bayern-ludwigsburg-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-28.welt.1",
+  "d": "2026-12-28",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Im Hafen welcher Stadt trafen US-Angriffe Ende Dezember 2026 militärische Anlagen?",
+  "a": "Havanna",
+  "w": [
+   "Santiago de Cuba",
+   "Matanzas",
+   "Caracas"
+  ],
+  "i": "Die USA griffen Ziele in Kuba an; die Bundesregierung rief zur Deeskalation auf und zweifelte die Völkerrechtskonformität an.",
+  "src": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-28.welt.2",
+  "d": "2026-12-28",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Womit begründete US-Präsident Trump Ende Dezember 2026 den Angriff auf Ziele in Kuba?",
+  "a": "Mit einer direkten Bedrohung durch Drohnen",
+  "w": [
+   "Mit Chemiewaffen auf Kuba",
+   "Mit einem Angriff auf US-Schiffe",
+   "Mit einem Putschversuch"
+  ],
+  "i": "Trump nannte den Angriff einen „vollen Erfolg“.",
+  "src": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-28.welt.3",
+  "d": "2026-12-28",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wer gewann Ende Dezember 2026 die Präsidentschaftswahl in Serbien?",
+  "a": "Radomir Saicic",
+  "w": [
+   "Aleksandar Vucic",
+   "Milos Vucevic",
+   "Ivica Dacic"
+  ],
+  "i": "Saicic war der Kandidat der Studentenliste; viele Serben hoffen nach Jahren unter Machthaber Vucic auf einen Neuanfang.",
+  "src": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-28.welt.4",
+  "d": "2026-12-28",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "In den Luftraum welches Landes drang Ende Dezember 2026 ein russischer Marschflugkörper ein, was Putin als „technische Störung“ bedauerte?",
+  "a": "Finnland",
+  "w": [
+   "Estland",
+   "Norwegen",
+   "Polen"
+  ],
+  "i": "Putin sprach darüber mit dem finnischen Präsidenten Stubb.",
+  "src": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.welt.5",
+  "d": "2026-12-28",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Welcher Regierungschef traf Ende Dezember 2026 in Moskau Russlands Präsidenten Putin und erntete dafür Kritik in der Heimat?",
+  "a": "Fico (Slowakei)",
+  "w": [
+   "Orbán (Ungarn)",
+   "Babiš (Tschechien)",
+   "Tusk (Polen)"
+  ],
+  "i": "Fico warb in Moskau für Nähe zu Russland.",
+  "src": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.welt.6",
+  "d": "2026-12-28",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "In welchem Land griffen Ende Dezember 2026 Angreifer eine Kirche an, mit vielen Toten?",
+  "a": "Mosambik",
+  "w": [
+   "Nigeria",
+   "Kongo",
+   "Burkina Faso"
+  ],
+  "i": "Im Norden Mosambiks kommt es immer wieder zu Angriffen islamistischer Terroristen.",
+  "src": "https://www.tagesschau.de/ausland/afrika/massaker-mosambik-kirche-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.welt.7",
+  "d": "2026-12-28",
+  "r": "welt",
+  "k": "Sport",
+  "q": "Aus welchem Land stammt der 20-Jährige, der Ende Dezember 2026 Schnellschach-Weltmeister wurde, während Magnus Carlsen den Titel verpasste?",
+  "a": "Indien",
+  "w": [
+   "Norwegen",
+   "China",
+   "USA"
+  ],
+  "i": "Carlsen wurde nur Zweiter.",
+  "src": "https://www.sportschau.de/schach/carlsen-verpasst-wm-titel-20-jaehriger-inder-triumphiert,schnellschach-wm-carlsen-nur-zweiter-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.welt.8",
+  "d": "2026-12-28",
+  "r": "welt",
+  "k": "Sport",
+  "q": "Wer gewann Ende Dezember 2026 die Weltcup-Abfahrt von Bormio auf der Stelvio?",
+  "a": "Marco Odermatt",
+  "w": [
+   "Franjo von Allmen",
+   "Vincent Kriechmayr",
+   "Aleksander Aamodt Kilde"
+  ],
+  "i": "Der Schweizer triumphierte „historisch“; der Deutsche Simon Jocher überzeugte.",
+  "src": "https://www.sportschau.de/wintersport/ski-alpin/marco-odermatt-sieg-bormio-abfahrt-simon-jocher-ueberzeugt,ski-alpin-abfahrt-bormio-weltcup-100.html",
   "p": 2
  }
 ]
