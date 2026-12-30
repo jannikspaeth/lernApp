@@ -1,37 +1,5 @@
 [
  {
-  "id": "2026-06-11.welt.1",
-  "d": "2026-06-11",
-  "r": "welt",
-  "k": "Umwelt",
-  "q": "Welches Klimaphänomen im Pazifik rief die US-Wetterbehörde NOAA im Juni 2026 aus?",
-  "a": "El Niño",
-  "w": [
-   "La Niña",
-   "Den Golfstrom-Kollaps",
-   "Ein Ozonloch über Australien"
-  ],
-  "i": "Die NOAA hielt es für wahrscheinlich, dass es eines der stärksten seit 1950 wird.",
-  "src": "https://en.wikipedia.org/wiki/2026",
-  "p": 1
- },
- {
-  "id": "2026-06-12.welt.1",
-  "d": "2026-06-12",
-  "r": "welt",
-  "k": "Wirtschaft",
-  "q": "Wer wurde im Juni 2026 durch den Börsengang von SpaceX zum ersten Dollar-Billionär der Welt?",
-  "a": "Elon Musk",
-  "w": [
-   "Jeff Bezos",
-   "Mark Zuckerberg",
-   "Larry Ellison"
-  ],
-  "i": "Eine Billion entspricht tausend Milliarden Dollar.",
-  "src": "https://en.wikipedia.org/wiki/2026",
-  "p": 2
- },
- {
   "id": "2026-06-13.welt.1",
   "d": "2026-06-13",
   "r": "welt",
@@ -15981,6 +15949,502 @@
   ],
   "i": "Saicic ist der Kandidat der Studentischen Liste.",
   "src": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.de.1",
+  "d": "2026-12-28",
+  "r": "de",
+  "k": "Politik",
+  "q": "Welches Land war 2026 der größte Empfänger deutscher Rüstungsexporte, die der Bund in Rekordhöhe genehmigt hat (Meldung vom 28. Dezember 2026)?",
+  "a": "Ukraine",
+  "w": [
+   "Israel",
+   "Türkei",
+   "Polen"
+  ],
+  "i": "Die Bundesregierung genehmigte 2026 so viele Rüstungsexporte wie nie zuvor.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.de.2",
+  "d": "2026-12-28",
+  "r": "de",
+  "k": "Politik",
+  "q": "Was soll laut Meldung vom 28. Dezember 2026 in Deutschland bei Syrern verstärkt widerrufen werden?",
+  "a": "Der Schutzstatus",
+  "w": [
+   "Die Staatsbürgerschaft",
+   "Die Arbeitserlaubnis",
+   "Das Kindergeld"
+  ],
+  "i": "Die Behörden stützen sich dabei auf die veränderte Lage in Syrien; in der syrischen Community in Deutschland herrscht Verunsicherung.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/schutzstatus-syrer-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.de.3",
+  "d": "2026-12-28",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Mit welcher Gewerkschaft scheiterte am 28. Dezember 2026 die Tarifeinigung der Lufthansa, weil die Flugbegleitenden sie ablehnten?",
+  "a": "UFO",
+  "w": [
+   "Verdi",
+   "Vereinigung Cockpit",
+   "GDL"
+  ],
+  "i": "Die Kabinengewerkschaft UFO und die Lufthansa hatten sich zuvor geeinigt; die Flugbegleitenden lehnten das Ergebnis ab.",
+  "src": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.de.4",
+  "d": "2026-12-28",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Bis zu welchem Jahr will die Deutsche Bahn laut Ankündigung vom 28. Dezember 2026 noch 13 vielbefahrene Strecken sperren und umfassend sanieren?",
+  "a": "2031",
+  "w": [
+   "2028",
+   "2029",
+   "2035"
+  ],
+  "i": "Die Bahn kündigt damit weitere Jahre mit Baustellen und Geduldsproben für Reisende an.",
+  "src": "https://www.tagesschau.de/wirtschaft/verbraucher/deutsche-bahn-baustellen-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-28.de.5",
+  "d": "2026-12-28",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Wofür startete in Deutschland am 29. Dezember 2026 der Verkauf für den Privatgebrauch (Meldung vom 28. Dezember 2026)?",
+  "a": "Silvester-Feuerwerk (Pyrotechnik)",
+  "w": [
+   "Weihnachtsbäume",
+   "Eintrittskarten für den Karneval",
+   "Sommerreifen"
+  ],
+  "i": "Die tagesschau erklärte, welches Feuerwerk erlaubt ist und wo das Böllern verboten bleibt.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-28.de.6",
+  "d": "2026-12-28",
+  "r": "de",
+  "k": "Katastrophen",
+  "q": "In welcher nordrhein-westfälischen Stadt stürzte am 28. Dezember 2026 ein Wohnhaus ein, wobei zwei Menschen starben und zehn vermisst wurden?",
+  "a": "Leverkusen",
+  "w": [
+   "Duisburg",
+   "Bochum",
+   "Münster"
+  ],
+  "i": "Nach dem Einsturz des Wohngebäudes liefen Rettungsarbeiten; zwei Menschen kamen ums Leben, zehn galten als vermisst.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.de.7",
+  "d": "2026-12-28",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welcher Verein gewann am 28. Dezember 2026 das Basketball-Bundesliga-Spitzenspiel gegen die Ludwigsburger?",
+  "a": "FC Bayern München",
+  "w": [
+   "Alba Berlin",
+   "Telekom Baskets Bonn",
+   "ratiopharm Ulm"
+  ],
+  "i": "Die Bayern gewannen das Spitzenspiel und widerlegten damit Krisengerede.",
+  "src": "https://www.sportschau.de/basketball/bundesliga/doch-keine-krise-bayern-gewinnen-bbl-spitzenspiel,spielbericht-bbl-bayern-ludwigsburg-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-28.de.8",
+  "d": "2026-12-28",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welcher deutsche Handball-Spielmacher bereitete Ende Dezember 2026 kurz vor der Heim-WM mit Verletzungssorgen Sorgen?",
+  "a": "Juri Knorr",
+  "w": [
+   "Andreas Wolff",
+   "Julian Köster",
+   "Johannes Golla"
+  ],
+  "i": "Die Handball-WM im Januar 2027 findet in Deutschland statt; Knorr gilt als zentraler Spielmacher der Nationalmannschaft.",
+  "src": "https://www.sportschau.de/handball/nationalmannschaft/kurz-vor-heim-wm-sorgen-um-spielmacher-juri-knorr,knorr-verletzungssorgen-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-28.welt.1",
+  "d": "2026-12-28",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Welchen Ort in Kuba griffen die USA am 28. Dezember 2026 militärisch an?",
+  "a": "Den Hafen von Havanna",
+  "w": [
+   "Die Basis Guantánamo",
+   "Den Flughafen von Santiago de Cuba",
+   "Die Insel Isla de la Juventud"
+  ],
+  "i": "Der Angriff löste weltweit Besorgnis und Kritik aus; US-Präsident Trump nannte ihn einen vollen Erfolg.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
+  "p": 3
+ },
+ {
+  "id": "2026-12-28.welt.2",
+  "d": "2026-12-28",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wie reagierte Kuba am 28. Dezember 2026 diplomatisch auf die US-Angriffe?",
+  "a": "Es brach die diplomatischen Beziehungen zu den USA ab",
+  "w": [
+   "Es rief den UN-Sicherheitsrat zu einer Notsitzung zusammen",
+   "Es schloss alle Häfen für Handelsschiffe",
+   "Es erklärte den USA offiziell den Krieg"
+  ],
+  "i": "Kuba wies zudem US-Personal aus und setzte Abschiebeflüge aus.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
+  "p": 3
+ },
+ {
+  "id": "2026-12-28.welt.3",
+  "d": "2026-12-28",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wer gewann Ende Dezember 2026 die Präsidentenwahl in Serbien als Kandidat der Studentenliste?",
+  "a": "Radomir Saicic",
+  "w": [
+   "Aleksandar Vucic",
+   "Milos Vucevic",
+   "Ivica Dacic"
+  ],
+  "i": "Nach vielen Jahren unter Machthaber Vucic hoffen viele Serben auf einen Neuanfang.",
+  "src": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-28.welt.4",
+  "d": "2026-12-28",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wen löste Saddam Haftar am 28. Dezember 2026 als Oberbefehlshaber der Libyschen Arabischen Streitkräfte ab?",
+  "a": "Seinen Vater Khalifa Haftar",
+  "w": [
+   "Seinen Bruder Khaled Haftar",
+   "Abdul Hamid Dbeibah",
+   "Fathi Baschaga"
+  ],
+  "i": "Saddam Haftar wurde vereidigt und ist damit de facto Anführer der Regierung der Nationalen Stabilität.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.welt.5",
+  "d": "2026-12-28",
+  "r": "welt",
+  "k": "Recht",
+  "q": "In welches Land wurde der Ex-Regierungschefin Sheikh Hasina am 28. Dezember 2026 an einem Grenzübergang die Einreise verweigert?",
+  "a": "Bangladesch",
+  "w": [
+   "Indien",
+   "Nepal",
+   "Pakistan"
+  ],
+  "i": "Hasina sprach am Grenzübergang Petrapole erstmals seit ihrem Sturz 2024 vor Medien; in Bangladesch droht ihr ein Todesurteil.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.welt.6",
+  "d": "2026-12-28",
+  "r": "welt",
+  "k": "Recht",
+  "q": "In welchem Land wurde am 28. Dezember 2026 Satoshi Uematsu hingerichtet, der 2016 in einem Pflegeheim 19 Menschen erstochen hatte?",
+  "a": "Japan",
+  "w": [
+   "Südkorea",
+   "Singapur",
+   "Taiwan"
+  ],
+  "i": "Uematsu war für den Messerangriff von Sagamihara verurteilt; am selben Tag wurde ein weiterer Verurteilter hingerichtet.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.welt.7",
+  "d": "2026-12-28",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "In welchem Land starben am 28. Dezember 2026 bei einem Lkw-Unglück auf der Straße Lapai–Lambata mindestens 41 Menschen?",
+  "a": "Nigeria",
+  "w": [
+   "Kenia",
+   "Ghana",
+   "Äthiopien"
+  ],
+  "i": "Mehr als 70 weitere Menschen wurden verletzt; der Unfall ereignete sich im Bundesstaat Niger.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
+  "p": 2
+ },
+ {
+  "id": "2026-12-28.welt.8",
+  "d": "2026-12-28",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Welche Marke an Todesopfern überschritt laut Gesundheitsministerium im Gazastreifen am 28. Dezember 2026 die Gesamtzahl seit Kriegsbeginn 2023?",
+  "a": "75.000",
+  "w": [
+   "30.000",
+   "50.000",
+   "100.000"
+  ],
+  "i": "Menschen, die an Kälte, Mangelernährung oder Krankheit starben, sind in dieser Zahl nicht enthalten.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
+  "p": 2
+ },
+ {
+  "id": "2026-12-29.de.1",
+  "d": "2026-12-29",
+  "r": "de",
+  "k": "Politik",
+  "q": "Was will der SPD-Politiker Wiese laut Meldung vom 29. Dezember 2026 abschaffen?",
+  "a": "Die geheime Kanzlerwahl im Bundestag",
+  "w": [
+   "Die Fünf-Prozent-Hürde",
+   "Die Wahl des Bundespräsidenten durch die Bundesversammlung",
+   "Die Kanzlerschaftsbegrenzung"
+  ],
+  "i": "Bisher wählt der Bundestag den Kanzler in geheimer Abstimmung.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-29.de.2",
+  "d": "2026-12-29",
+  "r": "de",
+  "k": "Politik",
+  "q": "Wen schickte das BSW am 29. Dezember 2026 als eigenen Kandidaten für die Bundespräsidentenwahl im Februar ins Rennen?",
+  "a": "Harald Kujat",
+  "w": [
+   "Wolfgang Ischinger",
+   "Sahra Wagenknecht",
+   "Joachim Gauck"
+  ],
+  "i": "Kujat ist ehemaliger General der Bundeswehr.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-29.de.3",
+  "d": "2026-12-29",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Wann beginnt laut Meldung vom 29. Dezember 2026 das Insolvenzverfahren für die Warenhauskette Galeria?",
+  "a": "Am 1. Januar 2027",
+  "w": [
+   "Am 1. Februar 2027",
+   "Am 1. April 2027",
+   "Am 15. Januar 2027"
+  ],
+  "i": "Welche Standorte erhalten bleiben, entscheidet sich in den folgenden Wochen; es gibt erste Übernahmeangebote.",
+  "src": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-29.de.4",
+  "d": "2026-12-29",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Welche Vornamen führten Ende Dezember 2026 die bundesweite Liste der beliebtesten Babynamen an?",
+  "a": "Noah und Sophia",
+  "w": [
+   "Leon und Emma",
+   "Ben und Mia",
+   "Paul und Hannah"
+  ],
+  "i": "In den Ländern gibt es mehr Abwechslung als in der Bundesliste.",
+  "src": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-29.de.5",
+  "d": "2026-12-29",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Wie viele Seniorinnen und Senioren in Deutschland sind laut Meldung vom 29. Dezember 2026 auf Sozialhilfe angewiesen (Höchststand)?",
+  "a": "Über 773.000",
+  "w": [
+   "Rund 150.000",
+   "Rund 300.000",
+   "Über 2 Millionen"
+  ],
+  "i": "Altersarmut ist damit auf einem Höchststand; die Rente steht deshalb in der Kritik.",
+  "src": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-29.de.6",
+  "d": "2026-12-29",
+  "r": "de",
+  "k": "Sport",
+  "q": "Wer gewann am 29. Dezember 2026 das Auftaktspringen der Vierschanzentournee in Oberstdorf?",
+  "a": "Marius Lindvik",
+  "w": [
+   "Philipp Raimund",
+   "Karl Geiger",
+   "Ryoyu Kobayashi"
+  ],
+  "i": "Die deutschen Skispringer schnitten dabei historisch schwach ab.",
+  "src": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-maenner-bericht-karl-geiger-philipp-raimund-marius-lindvik,vierschanzentournee-weltcup-oberstdorf-auftakt-philipp-raimund-karl-geiger-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-29.de.7",
+  "d": "2026-12-29",
+  "r": "de",
+  "k": "Sport",
+  "q": "Bei welcher Weltmeisterschaft scheiterte Michael van Gerwen am 29. Dezember 2026 in Runde drei?",
+  "a": "Darts-WM in London",
+  "w": [
+   "Snooker-WM",
+   "Handball-WM",
+   "Biathlon-WM"
+  ],
+  "i": "Van Gerwen schied in der dritten Runde aus.",
+  "src": "https://www.sportschau.de/darts/van-gerwen-scheitert-bei-darts-wm-in-runde-drei,darts-wm-van-gerwen-joyce-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-29.welt.1",
+  "d": "2026-12-29",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Auf welche Zahl stieg laut den Huthi vom 29. Dezember 2026 die Zahl der Toten nach einem saudischen Luftangriff auf Mocha im Jemen?",
+  "a": "37",
+  "w": [
+   "12",
+   "85",
+   "120"
+  ],
+  "i": "Zuvor war von 28 Toten die Rede gewesen.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
+  "p": 2
+ },
+ {
+  "id": "2026-12-29.welt.2",
+  "d": "2026-12-29",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wer wurde am 29. Dezember 2026 Regierungschefin Nordzyperns und führt eine Koalition, die die Wiedervereinigung Zyperns unterstützt?",
+  "a": "Sıla Usar İncirli",
+  "w": [
+   "Ersin Tatar",
+   "Tufan Erhürman",
+   "Ersan Saner"
+  ],
+  "i": "Es ist die erste Regierung seit 2019, die die Wiedervereinigung Zyperns unterstützt.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
+  "p": 2
+ },
+ {
+  "id": "2026-12-29.welt.3",
+  "d": "2026-12-29",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Wer wurde am 29. Dezember 2026 in Spanien mit der Regierungsbildung beauftragt?",
+  "a": "Alberto Núñez Feijóo",
+  "w": [
+   "Pedro Sánchez",
+   "Santiago Abascal",
+   "Yolanda Díaz"
+  ],
+  "i": "Der Konservative dürfte mit Unterstützung der Partei Vox Regierungschef werden.",
+  "src": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-29.welt.4",
+  "d": "2026-12-29",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Wie viele Menschen kamen Ende Dezember 2026 bei Lawinen und einem Erdrutsch nach 75-stündigem Dauerschnee in Jammu und Kashmir mindestens ums Leben?",
+  "a": "23",
+  "w": [
+   "5",
+   "9",
+   "60"
+  ],
+  "i": "Der Dauerschneefall war ein Rekord.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
+  "p": 2
+ },
+ {
+  "id": "2026-12-29.welt.5",
+  "d": "2026-12-29",
+  "r": "welt",
+  "k": "Umwelt",
+  "q": "Wie viele Distrikte rief die indische Regierung von Tamil Nadu am 29. Dezember 2026 wegen Dürre zum Notstand aus?",
+  "a": "Alle 38 Distrikte",
+  "w": [
+   "12 Distrikte",
+   "Nur die Hauptstadtregion Chennai",
+   "Nur 5 Küstendistrikte"
+  ],
+  "i": "Das Land stellte dafür Hilfen von Rs 6.000 Crore bereit.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
+  "p": 1
+ },
+ {
+  "id": "2026-12-29.welt.6",
+  "d": "2026-12-29",
+  "r": "welt",
+  "k": "Recht",
+  "q": "Welches Verbot sieht ein am 29. Dezember 2026 in Kirgisistan von einem Parlamentsausschuss vorangebrachtes Gesetz für Ausländer vor?",
+  "a": "Leihmutterschaft",
+  "w": [
+   "Autokauf",
+   "Eigentumserwerb",
+   "Tierhaltung"
+  ],
+  "i": "Anlass war die Entdeckung von 22 per Leihmutterschaft geborenen Säuglingen in Bischkek; es drohen acht bis 20 Jahre Haft.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
+  "p": 1
+ },
+ {
+  "id": "2026-12-29.welt.7",
+  "d": "2026-12-29",
+  "r": "welt",
+  "k": "Wissenschaft",
+  "q": "Wie oft mussten zwei Astronauten Ende Dezember 2026 nach draußen, um das Kühlsystem der Raumstation ISS zu reparieren?",
+  "a": "Drei Mal",
+  "w": [
+   "Ein Mal",
+   "Zwei Mal",
+   "Fünf Mal"
+  ],
+  "i": "Der letzte Außeneinsatz verlief erfolgreich.",
+  "src": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-29.welt.8",
+  "d": "2026-12-29",
+  "r": "welt",
+  "k": "Gesellschaft",
+  "q": "Warum markiert das Jahr 2026 laut Südkoreas Gesundheitsministerium einen Einschnitt bei der Auslandsadoption koreanischer Kinder?",
+  "a": "Erstmals seit sieben Jahrzehnten wurde keine Adoption ins Ausland genehmigt",
+  "w": [
+   "Südkorea führte erstmals eine Obergrenze ein",
+   "Ausländische Adoptionen wurden ausschließlich durch private Agenturen abgewickelt",
+   "Südkorea trat der Haager Konvention aus"
+  ],
+  "i": "Der Staat hatte im Juli 2025 die Vermittlung von privaten Agenturen übernommen.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
   "p": 2
  }
 ]
