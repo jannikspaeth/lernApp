@@ -1,21 +1,5 @@
 [
  {
-  "id": "2026-06-13.welt.1",
-  "d": "2026-06-13",
-  "r": "welt",
-  "k": "Sport",
-  "q": "Welches Team gewann im Juni 2026 die Meisterschaft der Basketball-Liga NBA – zum ersten Mal seit 1973?",
-  "a": "Die New York Knicks",
-  "w": [
-   "Die San Antonio Spurs",
-   "Die Boston Celtics",
-   "Die Los Angeles Lakers"
-  ],
-  "i": "Die Knicks besiegten im Finale die San Antonio Spurs mit 4:1 Siegen.",
-  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_June_13",
-  "p": 2
- },
- {
   "id": "2026-06-14.de.1",
   "d": "2026-06-14",
   "r": "de",
@@ -16445,6 +16429,294 @@
   ],
   "i": "Der Staat hatte im Juli 2025 die Vermittlung von privaten Agenturen übernommen.",
   "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
+  "p": 2
+ },
+ {
+  "id": "2026-12-30.de.1",
+  "d": "2026-12-30",
+  "r": "de",
+  "k": "Katastrophen",
+  "q": "Wie viele Todesopfer forderte nach Angaben vom 30. Dezember 2026 der Einsturz eines vierstöckigen Gebäudes in Leverkusen (Nordrhein-Westfalen) insgesamt?",
+  "a": "Acht",
+  "w": [
+   "Drei",
+   "Zwölf",
+   "Zwanzig"
+  ],
+  "i": "Die zuletzt Vermissten wurden am 30. Dezember 2026 unter den Trümmern gefunden. Ein Bewohner steht im Verdacht, eine Explosion vor dem Einsturz verursacht zu haben.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+  "p": 3
+ },
+ {
+  "id": "2026-12-30.de.2",
+  "d": "2026-12-30",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Was entdeckten Polizisten laut tagesschau.de bis zum 30. Dezember 2026 unter anderem in Dortmund und Berlin vor Silvester?",
+  "a": "Mehrere Tonnen illegaler Pyrotechnik",
+  "w": [
+   "Mehrere Tonnen gefälschter Eintrittskarten",
+   "Mehrere Tonnen geschmuggelter Zigaretten",
+   "Mehrere Tonnen illegaler Feuerlöscher"
+  ],
+  "i": "Die Beschlagnahmungen gab es kurz vor dem Jahreswechsel 2026/27.",
+  "src": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-30.de.3",
+  "d": "2026-12-30",
+  "r": "de",
+  "k": "Recht",
+  "q": "Zu welchem Ergebnis kam am 30. Dezember 2026 ein Gericht zu den Personenkontrollen an der deutsch-luxemburgischen Grenze im Jahr 2025?",
+  "a": "Sie verstießen nicht gegen das Schengen-Abkommen",
+  "w": [
+   "Sie verstießen gegen das Schengen-Abkommen",
+   "Sie waren nur an Wochenenden zulässig",
+   "Sie waren mangels Rechtsgrundlage nichtig, aber Kontrollen durften bleiben"
+  ],
+  "i": "Das Gericht hielt die Kontrollen für rechtmäßig.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/grenzkontrollen-ovg-urteil-schengen-luxemburg-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-30.de.4",
+  "d": "2026-12-30",
+  "r": "de",
+  "k": "Recht",
+  "q": "Welches Grundrecht zweier Asylbewerberinnen sah das Bundesverfassungsgericht laut Meldung vom 30. Dezember 2026 im Zusammenhang mit einem Flughafenverfahren verletzt?",
+  "a": "Das Recht auf effektiven Rechtsschutz",
+  "w": [
+   "Das Recht auf Versammlungsfreiheit",
+   "Das Recht auf Eigentum",
+   "Das Recht auf freie Meinungsäußerung"
+  ],
+  "i": "Das Gericht in Karlsruhe gab den beiden Schutzsuchenden Recht.",
+  "src": "https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-30.de.5",
+  "d": "2026-12-30",
+  "r": "de",
+  "k": "Recht",
+  "q": "Wer ermittelt laut tagesschau.de Ende Dezember 2026 gegen zwei Letten wegen eines mutmaßlich im Auftrag Russlands geplanten Brandanschlags auf ein Ingenieurbüro?",
+  "a": "Die Bundesanwaltschaft",
+  "w": [
+   "Das Bundeskriminalamt allein",
+   "Die Staatsanwaltschaft Riga",
+   "Der Verfassungsschutz Hessen"
+  ],
+  "i": "Den Männern wird Sabotageverdacht vorgeworfen.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-30.de.6",
+  "d": "2026-12-30",
+  "r": "de",
+  "k": "Umwelt",
+  "q": "Wie ordnet die tagesschau-Wetterbilanz Ende Dezember 2026 das Jahr 2026 in Deutschland ein?",
+  "a": "Es zählt zu den wärmsten und sonnigsten seit Beginn der Wetteraufzeichnungen",
+  "w": [
+   "Es war das kälteste Jahr seit Beginn der Aufzeichnungen",
+   "Es war ein durchschnittliches Jahr ohne Auffälligkeiten",
+   "Es war das niederschlagsreichste Jahr der Geschichte"
+  ],
+  "i": "Dazu gab es Hitzerekorde, Niedrigwasser und trotz eines schneereichen Winters Schneechaos.",
+  "src": "https://www.tagesschau.de/inland/gesellschaft/wetterbilanz-2026-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-30.de.7",
+  "d": "2026-12-30",
+  "r": "de",
+  "k": "Politik",
+  "q": "Wie bewertet die Bundesregierung laut einer Stellungnahme Ende Dezember 2026 den US-Militärschlag gegen Kuba?",
+  "a": "Sie sieht darin einen Verstoß gegen das Völkerrecht",
+  "w": [
+   "Sie billigt ihn als Selbstverteidigung",
+   "Sie unterstützt ihn mit Truppen",
+   "Sie äußert sich gar nicht dazu"
+  ],
+  "i": "Berlin sieht keine völkerrechtliche Grundlage für den Angriff.",
+  "src": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-30.de.8",
+  "d": "2026-12-30",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Wen sollen laut Forderung von Ärztevertretern Ende Dezember 2026 mit einer Gebühr belegt werden, die Krankenkassen als „Strafgebühr“ kritisieren?",
+  "a": "Patienten, die ohne Überweisung zum Facharzt gehen",
+  "w": [
+   "Patienten, die Termine kurzfristig absagen",
+   "Patienten ohne Krankenversicherung",
+   "Patienten, die Hausärzte wechseln"
+  ],
+  "i": "Die Krankenkassen lehnen die Gebühr ab.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-30.welt.1",
+  "d": "2026-12-30",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Wie viele Kriegsgefangene wollten Russland und die Ukraine laut Berichten vom 30. Dezember 2026 in einem zweitägigen Austausch insgesamt freilassen?",
+  "a": "1.400",
+  "w": [
+   "400",
+   "700",
+   "3.000"
+  ],
+  "i": "Am ersten Tag tauschten beide Seiten je 350 Gefangene an der belarussisch-ukrainischen Grenze aus.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+  "p": 3
+ },
+ {
+  "id": "2026-12-30.welt.2",
+  "d": "2026-12-30",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Wie lange sollte die neue Waffenruhe in der Ukraine zum Jahreswechsel 2026/27 dauern?",
+  "a": "48 Stunden",
+  "w": [
+   "12 Stunden",
+   "7 Tage",
+   "30 Tage"
+  ],
+  "i": "Kurz vor Beginn gab es noch heftige russische Angriffe.",
+  "src": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-30.welt.3",
+  "d": "2026-12-30",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Wie viele Tote meldete der Gouverneur von Kursk, Alexander Chinstein, am 30. Dezember 2026 mindestens nach einem ukrainischen Angriff auf die Stadt Lgow?",
+  "a": "Mindestens 18",
+  "w": [
+   "Mindestens 3",
+   "Mindestens 40",
+   "Mindestens 100"
+  ],
+  "i": "Zudem gab es mehr als 40 Verletzte.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+  "p": 2
+ },
+ {
+  "id": "2026-12-30.welt.4",
+  "d": "2026-12-30",
+  "r": "welt",
+  "k": "Kultur",
+  "q": "Was geschah am 30. Dezember 2026 erstmals in ihrer Geschichte mit der Rose Parade in Pasadena (Kalifornien)?",
+  "a": "Sie wurde wegen schlechten Wetters verschoben",
+  "w": [
+   "Sie wurde ersatzlos abgesagt",
+   "Sie fand erstmals in Los Angeles statt",
+   "Sie wurde erstmals live im Fernsehen übertragen"
+  ],
+  "i": "Grund war schlechtes Wetter im Zusammenhang mit dem El-Niño-Ereignis 2026/27.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+  "p": 2
+ },
+ {
+  "id": "2026-12-30.welt.5",
+  "d": "2026-12-30",
+  "r": "welt",
+  "k": "Recht",
+  "q": "Welche Summe in Kryptowährungen erbeutete Nordkorea laut südkoreanischem Geheimdienst (Meldung vom 30. Dezember 2026) im Jahr 2026 durch Cyberangriffe?",
+  "a": "Etwa 7 Milliarden US-Dollar",
+  "w": [
+   "Etwa 70 Millionen US-Dollar",
+   "Etwa 700 Millionen US-Dollar",
+   "Etwa 70 Milliarden US-Dollar"
+  ],
+  "i": "Davon sollen rund 6 Milliarden Dollar vom Handelsplatz Binance gestohlen worden sein.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+  "p": 2
+ },
+ {
+  "id": "2026-12-30.welt.6",
+  "d": "2026-12-30",
+  "r": "welt",
+  "k": "Umwelt",
+  "q": "Für welche Unternehmen trat am 30. Dezember 2026 die EU-Entwaldungsverordnung in Kraft?",
+  "a": "Für große und mittlere Unternehmen",
+  "w": [
+   "Nur für Kleinstunternehmen",
+   "Nur für staatliche Unternehmen",
+   "Nur für Banken"
+  ],
+  "i": "Sie verbietet den Handel mit bestimmten Rohstoffen von Flächen, die nach dem 31. Dezember 2020 entwaldet wurden.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+  "p": 2
+ },
+ {
+  "id": "2026-12-30.welt.7",
+  "d": "2026-12-30",
+  "r": "welt",
+  "k": "Wirtschaft",
+  "q": "Wohin brachte am 30. Dezember 2026 das Schiff Filiz Sultan des türkischen Unternehmens Karpowership das erste von zwei schwimmenden Kraftwerken?",
+  "a": "Zum Maracaibo-See in Venezuela",
+  "w": [
+   "Zum Bosporus in der Türkei",
+   "Zum Orinoco-Delta in Venezuela",
+   "Zum Hafen von Havanna"
+  ],
+  "i": "Es soll helfen, die täglichen Stromausfälle in Venezuela zu lindern.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+  "p": 1
+ },
+ {
+  "id": "2026-12-30.welt.8",
+  "d": "2026-12-30",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Wie viele Menschen starben laut Meldung vom 30. Dezember 2026 beim Einsturz eines Daches eines Gebäudes mit Fabrikarbeitern in Sheikhupura (Pakistan)?",
+  "a": "Sechs",
+  "w": [
+   "Eine",
+   "Zwanzig",
+   "Fünfzig"
+  ],
+  "i": "Weitere 14 Menschen wurden verletzt.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+  "p": 1
+ },
+ {
+  "id": "2026-12-30.welt.9",
+  "d": "2026-12-30",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Was hat die Türkei laut eigenen Angaben Ende Dezember 2026 außer Landes gebracht?",
+  "a": "Das russische Raketenabwehrsystem S-400",
+  "w": [
+   "Das amerikanische Patriot-System",
+   "Den deutschen Eurofighter",
+   "Das israelische Eisenkuppel-System"
+  ],
+  "i": "Das System war lange Streitpunkt mit den NATO-Partnern.",
+  "src": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-30.welt.10",
+  "d": "2026-12-30",
+  "r": "welt",
+  "k": "Sport",
+  "q": "Wie endete laut Sportschau-Bericht vom 30. Dezember 2026 das Premier-League-Spiel Aston Villa gegen den FC Liverpool, nachdem Liverpool 0:2 zurücklag?",
+  "a": "5:2 für Liverpool",
+  "w": [
+   "2:2",
+   "3:2 für Aston Villa",
+   "0:2 Endstand"
+  ],
+  "i": "Ein brutales Foul ermöglichte laut Bericht das Comeback.",
+  "src": "https://www.sportschau.de/fussball/premier-league/52-nach-02-brutales-foul-ermoeglicht-liverpool-comeback,spielbericht-aston-villa-liverpool-100.html",
   "p": 2
  }
 ]
