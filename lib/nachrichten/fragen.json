@@ -1,37 +1,5 @@
 [
  {
-  "id": "2026-06-14.de.1",
-  "d": "2026-06-14",
-  "r": "de",
-  "k": "Sport",
-  "q": "Mit welchem Ergebnis gewann Deutschland bei der WM 2026 sein Spiel gegen Curaçao, den kleinsten WM-Teilnehmer der Geschichte?",
-  "a": "7:1",
-  "w": [
-   "2:0",
-   "3:1",
-   "1:0"
-  ],
-  "i": "Curaçao erzielte dabei sein erstes WM-Tor überhaupt.",
-  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_June_14",
-  "p": 1
- },
- {
-  "id": "2026-06-14.welt.1",
-  "d": "2026-06-14",
-  "r": "welt",
-  "k": "Sport",
-  "q": "Welches Team gewann im Juni 2026 den Stanley Cup im Eishockey?",
-  "a": "Die Carolina Hurricanes",
-  "w": [
-   "Die Vegas Golden Knights",
-   "Die Edmonton Oilers",
-   "Die Florida Panthers"
-  ],
-  "i": "Für die Hurricanes war es der erste Titel seit 2006.",
-  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_June_14",
-  "p": 1
- },
- {
   "id": "2026-06-16.welt.1",
   "d": "2026-06-16",
   "r": "welt",
@@ -16718,5 +16686,277 @@
   "i": "Ein brutales Foul ermöglichte laut Bericht das Comeback.",
   "src": "https://www.sportschau.de/fussball/premier-league/52-nach-02-brutales-foul-ermoeglicht-liverpool-comeback,spielbericht-aston-villa-liverpool-100.html",
   "p": 2
+ },
+ {
+  "id": "2026-12-31.de.1",
+  "d": "2026-12-31",
+  "r": "de",
+  "k": "Politik",
+  "q": "Wozu rief Bundeskanzler Merz in seiner Neujahrsansprache zum Jahreswechsel 2026/2027 auf?",
+  "a": "Zu Zuversicht und Zusammenhalt",
+  "w": [
+   "Zu strengeren Sparmaßnahmen",
+   "Zu vorgezogenen Neuwahlen",
+   "Zu einer Einführung der Wehrpflicht für alle"
+  ],
+  "i": "Laut tagesschau sagte der Kanzler, Spaltung dürfe das Land nicht prägen.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-31.de.2",
+  "d": "2026-12-31",
+  "r": "de",
+  "k": "Gesellschaft",
+  "q": "Welches Verhalten will das Bundesgesundheitsministerium laut tagesschau-Bericht vom 31. Dezember 2026 verringern?",
+  "a": "Riskantes Trinkverhalten (Alkohol)",
+  "w": [
+   "Rauchen in der Öffentlichkeit",
+   "Übermäßigen Zuckerkonsum",
+   "Medikamentenmissbrauch"
+  ],
+  "i": "Diskutiert wird etwa, ob höhere Steuern ein Weg dazu sein könnten.",
+  "src": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-31.de.3",
+  "d": "2026-12-31",
+  "r": "de",
+  "k": "Sport",
+  "q": "Wo sprang Skispringerin Scharfenberg am 31. Dezember 2026 bei der Vierschanzentournee der Frauen aufs Podest?",
+  "a": "In Garmisch-Partenkirchen",
+  "w": [
+   "In Oberstdorf",
+   "In Innsbruck",
+   "In Bischofshofen"
+  ],
+  "i": "Die Sportschau sprach von einer Sensation und von Tournee-Geschichte.",
+  "src": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-garmisch-partenkirchen-frauen,vierschanzentournee-weltcup-garmisch-partenkirchen-bericht-frauen-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-31.de.4",
+  "d": "2026-12-31",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welche Tennisspielerin sagte Ende Dezember 2026 ihre Teilnahme an den Australian Open ab?",
+  "a": "Eva Lys",
+  "w": [
+   "Laura Siegemund",
+   "Tatjana Maria",
+   "Angelique Kerber"
+  ],
+  "i": "Die Absage meldete die Sportschau am 31. Dezember 2026.",
+  "src": "https://www.sportschau.de/tennis/eva-lys-sagt-fuer-australian-open-ab,eva-lys-absage-australian-open-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-31.de.5",
+  "d": "2026-12-31",
+  "r": "de",
+  "k": "Sport",
+  "q": "Welcher Fußball-Wettbewerb steht laut Sportschau-Bericht vom 31. Dezember 2026 vor dem Aus?",
+  "a": "Die Icon League",
+  "w": [
+   "Die Conference League",
+   "Der DFB-Supercup",
+   "Die Club-Weltmeisterschaft"
+  ],
+  "i": "Die Sportschau fragt, ob damit der Hype um die Liga endet.",
+  "src": "https://www.sportschau.de/fussball/ende-des-hypes-icon-league-vor-dem-aus,icon-league-vor-dem-aus-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-31.de.6",
+  "d": "2026-12-31",
+  "r": "de",
+  "k": "Wirtschaft",
+  "q": "Wie bewertet die tagesschau am 31. Dezember 2026 das Jahr 2026 für deutsche Autobauer?",
+  "a": "Sie verloren weiter an Boden",
+  "w": [
+   "Sie erzielten Rekordgewinne",
+   "Sie gewannen deutlich Marktanteile",
+   "Sie blieben völlig unverändert stark"
+  ],
+  "i": "Im Bericht geht es um Herausforderungen durch chinesische Konkurrenz und den Standort.",
+  "src": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-31.de.7",
+  "d": "2026-12-31",
+  "r": "de",
+  "k": "Umwelt",
+  "q": "Was erschwert laut tagesschau-Bericht vom 31. Dezember 2026 die Herstellung von Sekt?",
+  "a": "Der Klimawandel",
+  "w": [
+   "Der Fachkräftemangel",
+   "Ein Mangel an Glasflaschen",
+   "Neue EU-Zölle"
+  ],
+  "i": "Hersteller müssen auf die veränderten Bedingungen reagieren.",
+  "src": "https://www.tagesschau.de/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-31.welt.1",
+  "d": "2026-12-31",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Was haben die Huthi laut saudisch geführter Koalition Ende Dezember 2026 im südlichen Roten Meer begonnen?",
+  "a": "Seeminen zu legen",
+  "w": [
+   "Tanker zu kapern",
+   "Häfen zu blockieren",
+   "Raketen auf Dschidda zu feuern"
+  ],
+  "i": "Die Koalition entschärfte nach eigenen Angaben 26 Minen an internationalen Schifffahrtsrouten.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31",
+  "p": 2
+ },
+ {
+  "id": "2026-12-31.welt.2",
+  "d": "2026-12-31",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Wie viele Zivilisten, darunter ein Al-Dschasira-Kameramann, starben am 31. Dezember 2026 bei einem Luftangriff auf ein Hotel in Gedaref im Sudan?",
+  "a": "Drei",
+  "w": [
+   "Zwölf",
+   "Dreißig",
+   "Über hundert"
+  ],
+  "i": "Der Angriff fiel in den Bürgerkrieg im Sudan.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31",
+  "p": 2
+ },
+ {
+  "id": "2026-12-31.welt.3",
+  "d": "2026-12-31",
+  "r": "welt",
+  "k": "Wirtschaft",
+  "q": "Auf wie viel Prozent ordnete US-Präsident Trump am 31. Dezember 2026 die Zölle auf Fahrzeug- und Autoteile-Importe aus Kanada an (zuvor 25 Prozent)?",
+  "a": "35 Prozent",
+  "w": [
+   "15 Prozent",
+   "50 Prozent",
+   "10 Prozent"
+  ],
+  "i": "Die Erhöhung gilt laut AFP auch für nicht-US-amerikanische Komponenten von Waren, die unter das USMCA-Abkommen fallen.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31",
+  "p": 2
+ },
+ {
+  "id": "2026-12-31.welt.4",
+  "d": "2026-12-31",
+  "r": "welt",
+  "k": "Politik",
+  "q": "Welchen beiden Ländern entzog US-Präsident Trump am 31. Dezember 2026 per Proklamation die Handelsvorteile des African Growth and Opportunity Act (ab 1. Januar 2027)?",
+  "a": "Ruanda und Südafrika",
+  "w": [
+   "Kenia und Nigeria",
+   "Ghana und Äthiopien",
+   "Ägypten und Marokko"
+  ],
+  "i": "Trump begründete das mit einer angeblich nicht erfüllten Programm-Berechtigung.",
+  "src": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31",
+  "p": 2
+ },
+ {
+  "id": "2026-12-31.welt.5",
+  "d": "2026-12-31",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Wie viele Menschen starben laut Medienberichten mindestens bei einem Lawinenunglück in Gurez im indisch kontrollierten Kaschmir (Stand 31. Dezember 2026)?",
+  "a": "Mindestens 65",
+  "w": [
+   "Mindestens 15",
+   "Mindestens 25",
+   "Mindestens 150"
+  ],
+  "i": "Schwere Schneefälle hatten ganze Ortschaften von der Außenwelt abgeschnitten; Dutzende galten als vermisst.",
+  "src": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-31.welt.6",
+  "d": "2026-12-31",
+  "r": "welt",
+  "k": "Katastrophen",
+  "q": "Wie viele Menschen kamen am 31. Dezember 2026 bei einem Reisebusunglück in Erzurum in der Türkei ums Leben?",
+  "a": "23",
+  "w": [
+   "8",
+   "12",
+   "41"
+  ],
+  "i": "Der Bus stürzte laut AP eine Klippe hinab; 25 weitere Menschen wurden verletzt.",
+  "src": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-31.welt.7",
+  "d": "2026-12-31",
+  "r": "welt",
+  "k": "Konflikte",
+  "q": "Was wurde zum Jahreswechsel 2026/2027 im Ukraine-Krieg laut tagesschau abgeschlossen?",
+  "a": "Der bislang größte Austausch von Soldaten aus Gefangenschaft",
+  "w": [
+   "Ein Friedensvertrag zwischen beiden Ländern",
+   "Der Rückzug russischer Truppen aus allen besetzten Gebieten",
+   "Das erste direkte Treffen von Selenskyj und Putin"
+  ],
+  "i": "Freigelassene Kriegsgefangene kehrten pünktlich zum Jahreswechsel nach Hause zurück; die vereinbarte Waffenruhe wurde jedoch schon gebrochen.",
+  "src": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
+  "p": 3
+ },
+ {
+  "id": "2026-12-31.welt.8",
+  "d": "2026-12-31",
+  "r": "welt",
+  "k": "Kultur",
+  "q": "Warum boykottieren mehrere Sender die Übertragung des Wiener Neujahrskonzerts 2027?",
+  "a": "Weil ein Russe die Wiener Philharmoniker dirigiert",
+  "w": [
+   "Wegen eines Streiks der Orchestermusiker",
+   "Wegen eines Streits um Übertragungsrechte",
+   "Wegen eines Todesfalls im Orchester"
+  ],
+  "i": "Der Boykott erfolgt laut tagesschau aus Solidarität mit der Ukraine.",
+  "src": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
+  "p": 2
+ },
+ {
+  "id": "2026-12-31.welt.9",
+  "d": "2026-12-31",
+  "r": "welt",
+  "k": "Gesellschaft",
+  "q": "Welches Atoll begann am 31. Dezember 2026 als erstes das Jahr 2027?",
+  "a": "Kiritimati",
+  "w": [
+   "Tuvalu",
+   "Pitcairn",
+   "Guam"
+  ],
+  "i": "2027 begann dort bereits um 11 Uhr deutscher Zeit; wenig später folgten weitere Inseln.",
+  "src": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html",
+  "p": 1
+ },
+ {
+  "id": "2026-12-31.welt.10",
+  "d": "2026-12-31",
+  "r": "welt",
+  "k": "Umwelt",
+  "q": "Was setzte am 31. Dezember 2026 dem US-Bundesstaat Kalifornien laut tagesschau zu?",
+  "a": "Ein Wintersturm mit Starkregen, Schnee, Sturzfluten und Sturmböen",
+  "w": [
+   "Eine Hitzewelle",
+   "Eine Serie von Waldbränden",
+   "Ein schweres Erdbeben"
+  ],
+  "i": "Der Sturm zog mit heftigem Regen und Schneefall über den Bundesstaat hinweg.",
+  "src": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html",
+  "p": 1
  }
 ]
